@@ -1,1 +1,1 @@
-credits
+Mininet-WiFi is a release of Mininet (http://mininet.org/) which allows the using of both WiFi Stations and BaseStations.
