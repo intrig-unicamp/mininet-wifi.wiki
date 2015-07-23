@@ -1,7 +1,7 @@
 **Frequently Asked Questions (FAQs)**
 
 
-[What is default mode (a, b, g or n)?](#defaultmode)
+* [What is default mode (a, b, g or n)?](#defaultmode)
 
 
 
