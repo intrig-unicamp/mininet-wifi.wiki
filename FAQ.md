@@ -1,17 +1,19 @@
 **Frequently Asked Questions (FAQs)**
 
 
-* [What is default mode of APs and STAs (a, b, g or n)?](#defaultmode)  
 * [Is it possible add more than one wireless interface for a STA?](#wirelessiface) 
+* [What is default mode of APs and STAs (a, b, g or n)?](#defaultmode)  
+* [Why Do I need to set up wirelessRadios?](#wirelessradios) 
 
 
-
-
+<a name="wirelessiface"/>
+### Is it possible add more than one wireless interface for a STA?
+Yes, but you have to use a script and set a value for wirelessRadios. This value needs to be equals to total number of you topology has.
 
 <a name="defaultmode"/>
 ### What is default mode of APs and STAs (a, b, g or n)?
 The default mode is g.
 
-<a name="wirelessiface"/>
-### Is it possible add more than one wireless interface for a STA?
-Yes, but you have to use a script with necessary codes.  
+<a name="wirelessradios"/>
+### Why Do I need to set up wirelessRadios?
+The variable wirelessRadios is necessary cause Mininet-WiFi needs to know how many wireless interfaces the environment should have before beginning. 
