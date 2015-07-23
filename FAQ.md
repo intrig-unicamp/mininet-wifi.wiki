@@ -8,7 +8,7 @@
 
 <a name="wirelessiface"/>
 ### Is it possible add more than one wireless interface for a STA?
-Yes, but you have to use a script and set a value for wirelessRadios. This value needs to be equals to total number of you topology has.
+Yes, but you have to use a script and set up a value for wirelessRadios. This value needs to be equals to total number of wireless interfaces which the topology has.
 
 <a name="defaultmode"/>
 ### What is default mode of APs and STAs (a, b, g or n)?
@@ -16,4 +16,4 @@ The default mode is g.
 
 <a name="wirelessradios"/>
 ### Why Do I need to set up wirelessRadios?
-The variable wirelessRadios is necessary cause Mininet-WiFi needs to know how many wireless interfaces the environment should have before beginning. 
+The variable wirelessRadios is necessary cause Mininet-WiFi needs to know how many wireless interfaces the environment should have before starting. 
