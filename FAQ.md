@@ -16,4 +16,4 @@ The default mode is g.
 
 <a name="wirelessradios"/>
 ### Why do I need to set up wirelessRadios?
-The variable wirelessRadios is necessary cause Mininet-WiFi needs to know how many wireless interfaces the environment should have before starting. The value of wirelessRadios could be more than wireless devices that the environment has, but never smaller.
+The variable wirelessRadios is necessary cause Mininet-WiFi needs to know how many wireless interfaces the environment should have before starting. The value of wirelessRadios could be more than wireless devices that the environment has but never smaller than that.
