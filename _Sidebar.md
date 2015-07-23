@@ -3,7 +3,7 @@
 * [[Overview | https://github.com/intrig-unicamp/mininet-wifi/wiki/Overview]]
 
 ***
-* [[Download | intrig.dca.fee.unicamp.br]]
+* [[Download | http://wwww.intrig.dca.fee.unicamp.br]]
 * [[Source Code | https://github.com/intrig-unicamp/mininet-wifi]]
 
 ***
