@@ -15,5 +15,5 @@ Yes, but you have to use a script and set up a value for wirelessRadios. This va
 The default mode is g.
 
 <a name="wirelessradios"/>
-### Why Do I need to set up wirelessRadios?
-The variable wirelessRadios is necessary cause Mininet-WiFi needs to know how many wireless interfaces the environment should have before starting. 
+### Why do I need to set up wirelessRadios?
+The variable wirelessRadios is necessary cause Mininet-WiFi needs to know how many wireless interfaces the environment should have before starting. The value of wirelessRadios could be more than wireless devices that the environment has, but never smaller.
