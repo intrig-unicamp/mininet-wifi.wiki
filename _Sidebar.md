@@ -5,7 +5,7 @@
 ***
 * [[Download | http://intrig.dca.fee.unicamp.br/index.php/projects/projects.html]]
 * [[Source Code | https://github.com/intrig-unicamp/mininet-wifi]]
-* [[Reproduce Paper | https://github.com/intrig-unicamp/reproduce-paper]]
+* [[Reproduce Paper | https://github.com/intrig-unicamp/mininet-wifi/wiki/reproduce-paper]]
 
 ***
 * [[Credits | https://github.com/intrig-unicamp/mininet-wifi/wiki/Credits]]
