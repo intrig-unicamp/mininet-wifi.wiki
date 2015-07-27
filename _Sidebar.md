@@ -4,7 +4,7 @@
 
 ***
 * [[Download | http://intrig.dca.fee.unicamp.br/index.php/projects/projects.html]]
-* [[Reproduce Paper | https://github.com/intrig-unicamp/mininet-wifi/wiki/Reproducing-Paper]]
+* [[Reproducing Paper | https://github.com/intrig-unicamp/mininet-wifi/wiki/Reproducing-Paper]]
 * [[Source Code | https://github.com/intrig-unicamp/mininet-wifi]]
 
 ***
