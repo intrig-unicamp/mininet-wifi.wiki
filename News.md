@@ -3,4 +3,4 @@ Fixed some bugs
 Possible change both mac and ip addresses of STAs   
 
 **Beta Version 0.93 available!**  
-Possible work with wireless adhoc network.
+Possible work with wireless adhoc network  
