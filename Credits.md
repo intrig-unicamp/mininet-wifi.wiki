@@ -1,1 +1,1 @@
-Mininet-WiFi is a release of Mininet (http://mininet.org/).
+Mininet-WiFi is a fork of Mininet (http://mininet.org/).
