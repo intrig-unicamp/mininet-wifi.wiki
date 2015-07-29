@@ -1,1 +1,2 @@
-test
+Creating Network:
+`mn --wifi --ssid=new_ssid --mode=g`
