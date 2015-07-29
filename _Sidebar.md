@@ -1,5 +1,6 @@
 * [[Home | https://github.com/intrig-unicamp/mininet-wifi/wiki]]
 * [[FAQ | https://github.com/intrig-unicamp/mininet-wifi/wiki/FAQ]]
+* [[Sample Workflow | https://github.com/intrig-unicamp/mininet-wifi/wiki/Sample-Workflow]]
 * [[Overview | https://github.com/intrig-unicamp/mininet-wifi/wiki/Overview]]
 
 ***
