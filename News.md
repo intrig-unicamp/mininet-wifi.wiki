@@ -1,4 +1,7 @@
-**Beta Version 0.93 available!**  
+**Beta Version 0.96 available!**  
+Fixed bugs    
+  
+**Beta Version 0.95 available!**  
 Possible work with single and linear topology  
 
 **Beta Version 0.94 available!**  
