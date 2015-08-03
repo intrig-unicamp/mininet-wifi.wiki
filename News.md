@@ -1,5 +1,5 @@
 **Beta Version 0.96 available!**  
-Fixed bugs    
+Bugs fixed      
   
 **Beta Version 0.95 available!**  
 Possible work with single and linear topology  
