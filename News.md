@@ -1,5 +1,5 @@
 **Beta Version 0.97 available!**  
-Possible add multiple wireless interface to STAs        
+Possible add multiple wireless interfaces to STAs        
   
 **Beta Version 0.96 available!**  
 Bugs fixed      
