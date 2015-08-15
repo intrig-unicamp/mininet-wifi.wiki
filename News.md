@@ -12,7 +12,7 @@ Possible work with single and linear topology
 
 **Beta Version 0.94 available!**  
 Fixed some bugs  
-Possible change both mac and ip addresses of STAs   
+It's possible change both mac and ip addresses of STAs   
 
 **Beta Version 0.93 available!**  
 It's possible work with wireless adhoc network  
