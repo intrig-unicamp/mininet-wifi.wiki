@@ -8,7 +8,7 @@ Possible add multiple wireless interfaces to STAs
 Bugs fixed      
   
 **Beta Version 0.95 available!**  
-Possible work with single and linear topology  
+It's possible work with common Mininet topologies, such as single, linear and tree.    
 
 **Beta Version 0.94 available!**  
 Fixed some bugs  
