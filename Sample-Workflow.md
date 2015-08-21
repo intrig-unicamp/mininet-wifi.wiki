@@ -13,5 +13,5 @@ Another example, with a linear topology (where each Access Point has one host, a
 `sudo mn --wifi --test pingall --topo linear,5`  
 
 ###Setting a position to Nodes (only for Stations and Access Points):  
-You can add a station and set its position with: `sta1 = net.addStation( 'sta1', position='10,20,30' )`. (More details in examples/wifiPosition.py).    
+You can add a station and set its position with: `sta1 = net.addStation( 'sta1', position='10,20,30' )` (more details in examples/wifiPosition.py).    
 Type `position sta1` to see the current position of sta1. You can also use `distance sta1 sta2` to see the distance between two nodes.
