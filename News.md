@@ -1,3 +1,6 @@
+**Version 1.0 available!**  
+More bugs fixed and now it's possible set position to Stations and Access Points        
+  
 **Beta Version 0.98 available!**  
 More bugs fixed      
   
