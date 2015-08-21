@@ -11,3 +11,7 @@ The default topology is a single Access Point connected to two Stations. You cou
 
 Another example, with a linear topology (where each Access Point has one host, and all Access Points connect in a line via wired media):    
 `sudo mn --wifi --test pingall --topo linear,5`  
+
+###Setting a position to Nodes (only for Stations and Access Points):  
+You can add a station and set its position with: sta1 = `net.addStation( 'sta1', position='10,20,30' )`   
+More details in examples/wifiPosition.py  
