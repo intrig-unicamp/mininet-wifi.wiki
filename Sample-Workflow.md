@@ -1,18 +1,18 @@
 ###Creating Network:  
 You can create a simple network (2 STAs and 1 AP) with this command:  
-`mn --wifi --ssid=new_ssid --mode=g --channel=1`  
+mininet-wifi>`mn --wifi --ssid=new_ssid --mode=g --channel=1`  
 
-`mn --wifi` is mandatoty and the other parameters are optional.  
+mininet-wifi>`mn --wifi` is mandatoty and the other parameters are optional.  
 You can also use just `mn` if you want to work with Mininet and not Mininet-WiFi.
 
 ###Changing Topology Size and Type:  
 The default topology is a single Access Point connected to two Stations. You could change this to a different topo with --topo and pass parameters for that topology’s creation. For example, to verify all-pairs ping connectivity with one Access Point and five Stations:  
-`sudo mn --wifi --test pingall --topo single,5`  
+mininet-wifi>`sudo mn --wifi --test pingall --topo single,5`  
 
 Another example, with a linear topology (where each Access Point has one host, and all Access Points connect in a line via wired media):    
-`sudo mn --wifi --test pingall --topo linear,5`  
+mininet-wifi>`sudo mn --wifi --test pingall --topo linear,5`  
 
 ###Setting a position to Nodes (only for Stations and Access Points):  
 You can add a station and set its position with: `sta1 = net.addStation( 'sta1', position='10,20,30' )` (more details in examples/wifiPosition.py).    
   
-Type `position sta1` to see the current position of sta1. You can also use `distance sta1 sta2` to see the distance between two nodes.
+Type mininet-wifi>`position sta1` to see the current position of sta1. You can also use mininet-wifi>`distance sta1 sta2` to see the distance between two nodes.
