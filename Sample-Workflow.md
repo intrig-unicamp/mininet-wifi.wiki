@@ -17,4 +17,4 @@ You can add a station and set its position with: `sta1 = net.addStation( 'sta1',
   
 Type mininet-wifi>`position sta1` to see the current position of sta1. You can also use mininet-wifi>`distance sta1 sta2` to see the distance between two nodes.  
   
-Note: if the distance between sta and ap is greater than 30 meters they cannot associate by default  (that is normal). We are still working to provide better experience with position of nodes.
+Note: if the distance between sta and ap is greater than 30 meters they cannot associate by default  (that is normal). We are still working to provide better experience with the position of nodes.
