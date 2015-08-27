@@ -1,3 +1,6 @@
+**Version 1.0rc2 available!**  
+It is possible configure mobility of nodes  
+
 **Version 1.0 available!**  
 More bugs fixed and now it's possible set position to Stations and Access Points        
   
