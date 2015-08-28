@@ -1,5 +1,5 @@
 **Version 1.0rc2 available!**  
-It is possible configure mobility of nodes (use xterm for appropriate operation)   
+It is possible to configure mobility of nodes (use xterm for appropriate operation)   
 
 **Version 1.0 available!**  
 More bugs fixed and now it's possible set position to Stations and Access Points        
