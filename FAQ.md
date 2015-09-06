@@ -3,6 +3,7 @@
 * [Could I set any label for APs and STAs?](#label) 
 * [Is it possible add more than one wireless interface for a STA?](#wirelessiface) 
 * [What is default mode of APs and STAs (a, b, g or n)?](#defaultmode)  
+* [Which mobility models could I use?](#mobilitymodels)  
 * [Why Do I need to set up wirelessRadios?](#wirelessradios) 
   
   
@@ -19,6 +20,10 @@ Yes, but you have to use a script and set up a value for wirelessRadios. This va
 <a name="defaultmode"/>
 ### What is default mode of APs and STAs (a, b, g or n)?
 The default mode is g.
+  
+<a name="mobilitymodels"/>
+### Which mobility models could I use?  
+The available models are: RandomWalk, TruncatedLevyWalk, RandomDirection, RandomWaypoint, GaussMarkov.  
   
 <a name="wirelessradios"/>
 ### Why do I need to set up wirelessRadios?
