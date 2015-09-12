@@ -1,3 +1,6 @@
+**Version 1.2 available!**  
+It is possible to configure mobility and also use some mobility models (xterm is not required anymore).     
+
 **Version 1.0rc2 available!**  
 It is possible to configure mobility of nodes (use xterm for appropriate operation)   
 
