@@ -1,3 +1,6 @@
+**Version 1.2r6 available!**  
+It is possible connect stations and hosts and also switches and access points.     
+
 **Version 1.2 available!**  
 It is possible to configure mobility and also use some mobility models (xterm is not required anymore).     
 
