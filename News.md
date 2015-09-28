@@ -1,3 +1,6 @@
+**Version 1.4 available!**  
+It is possible set up a mesh networking
+
 **Version 1.2r6 available!**  
 It is possible connect stations and hosts and also switches and access points.     
 
