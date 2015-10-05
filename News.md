@@ -1,3 +1,6 @@
+**Version 1.5 available!**  
+Resources have been improved: https://www.youtube.com/watch?v=5b2Dp8xrKBM  
+
 **Version 1.4 available!**  
 It is possible set up a mesh networking
 
