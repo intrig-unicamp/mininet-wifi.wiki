@@ -1,6 +1,6 @@
 ### Paper X:  
 
-#### To reproduce the results of the paper you have two alternatives:  
+##### To reproduce the results of the paper you have two alternatives:  
 
 1) Virtual Machine: following the instructions inside _/home/mininetwifi/paper_ directory.    
 
