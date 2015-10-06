@@ -1,4 +1,4 @@
-### Paper X:  
+### Mininet-WiFi: Emulating Software-Defined Wireless Networks    
 
 ##### To reproduce the results of the paper you have two alternatives:  
 
