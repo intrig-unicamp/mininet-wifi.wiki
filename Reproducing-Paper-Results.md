@@ -8,6 +8,8 @@
 
 [Click here to get a Virtual Disk or Docker Image](http://intrig.dca.fee.unicamp.br/index.php/projects/projects.html)  
 
+***
+
 ### Paper Y:  
 
 #### Case 1: [Video] (https://www.youtube.com/watch?v=_C4H2gBdyQY)  
