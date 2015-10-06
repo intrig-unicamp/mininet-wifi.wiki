@@ -10,7 +10,7 @@
 
 ### Paper Y:  
 
-1. Get the Code [here] (https://github.com/intrig-unicamp/mininet-wifi/blob/master/demonstrations/allWirelessNetworksAroundUs.py)  
+1. Get the code [here] (https://github.com/intrig-unicamp/mininet-wifi/blob/master/demonstrations/allWirelessNetworksAroundUs.py)  
 
 2. Execute the code  
 
