@@ -1,6 +1,7 @@
 ##Papers
 
-* Fontes, R. R., Afzal, S., Brito, S. H. B., Santos, M., Rothenberg, C. E. “_Mininet-WiFi: Emulating Software-Defined Wireless Networks_“. In 2nd International Workshop on Management of SDN and NFV Systems 2015. Barcelona, Spain, Nov 2015. [Talk] [ [[ BibTex | http://www.bibsonomy.org/bib/bibtex/2b4f6ac6538a6228f2eb78e24db7cdc2c/chesteve ]] ]  
+* Fontes, R. R., Afzal, S., Brito, S. H. B., Santos, M., Rothenberg, C. E. “_Mininet-WiFi: Emulating Software-Defined Wireless Networks_“. In 2nd International Workshop on Management of SDN and NFV Systems 2015. Barcelona, Spain, Nov 2015. [ [[ PDF | https://dl.dropboxusercontent.com/u/15183439/pubs/mansdn-cnsm15-mininet-wifi-ramon.pdf ]] ]   [Talk] [ [[ BibTex | http://www.bibsonomy.org/bib/bibtex/2b4f6ac6538a6228f2eb78e24db7cdc2c/chesteve ]] ]  
+
 **This paper explains the basic Mininet-WiFi design and useful Case Studies.**
 
 * Fontes, R. R., Rothenberg, C. E. Towards an Emulator for Software-Defined Wireless Networks. In: SwitchOn 2015, São Paulo – SP – Brazil. [ [[Proceedings | http://switchon.ampath.net/wp-content/uploads/2015/08/switchon-proceedings_s.pdf]] ] [ [[Presentation | http://www.ramonfontes.com/mininetwifi/presentationSwitchOn.pdf]] ]  
