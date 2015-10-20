@@ -5,7 +5,7 @@ _1.5r7:_ Code more clear and errors fixed.
 
 _Strongest-signal-first (SSF):_ Use aprange = number. Example:    
  `net.startMobility(startTime=0, model='RandomWayPoint', max_x=100, max_y=100, min_v=0.7, max_v=0.9, **aprange=10**)`  
-It means that if the distance from a station and its current associated AP is higher than 10 and the distance from the same station to another AP is less than 10 the station should disassociate and associate to the other one.  
+It means that if the distance from a station and its current associated AP is greater than 10 and the distance from the same station to another AP is smaller than 10 the station should disassociate and associate to the other one.  
 
 _Least-loaded-first (LLF):_ Use llf=True. Example:  
 `net.startMobility(startTime=0, model='RandomWayPoint', max_x=100, max_y=100, min_v=0.7, max_v=0.9, **llf=True**)`  
