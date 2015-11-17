@@ -1,3 +1,7 @@
+**Version 1.6 available!**  
+* It is possible add multiple wifi interfaces ('antennas') in an AP.  
+* Code more clear.  
+
 **Version 1.5 available!**  
 Resources have been improved: https://www.youtube.com/watch?v=5b2Dp8xrKBM  
 _1.5r6:_ You can work with these two approaches: Strongest-signal-first (SSF) and Least-loaded-first (LLF).  
