@@ -4,7 +4,7 @@
 * [[Overview | https://github.com/intrig-unicamp/mininet-wifi/wiki/Overview]]
 
 ***
-* [[Demos | http://intrig.dca.fee.unicamp.br/index.php/projects/p.html]]
+* [[Demos | https://github.com/intrig-unicamp/mininet-wifi/wiki/Demos]]
 * [[Download | http://intrig.dca.fee.unicamp.br/index.php/projects/projects.html]]
 * [[Limitations |  https://github.com/intrig-unicamp/mininet-wifi/wiki/Limitations]]
 * [[Mailing List |  https://groups.google.com/forum/#!forum/mininet-wifi-discuss]]
