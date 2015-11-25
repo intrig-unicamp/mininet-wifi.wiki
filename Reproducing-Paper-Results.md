@@ -1,4 +1,4 @@
-### Mininet-WiFi: Emulating Software-Defined Wireless Networks    
+### Paper - [Mininet-WiFi: Emulating Software-Defined Wireless Networks](http://dl.ifip.org/db/conf/cnsm/cnsm2015sdn/1570196959.pdf) - Best Paper Award  
 
 ##### To reproduce the results of the paper you have two alternatives:  
 
@@ -10,7 +10,7 @@
 
 ***
 
-### Extended abstract: Towards an Emulator for Software Defined Wireless Networks
+### Extended abstract: [Towards an Emulator for Software Defined Wireless Networks](http://switchon.ampath.net/wp-content/uploads/2015/08/switchon-proceedings_s.pdf)
 
 #### Case 1: [Video] (https://www.youtube.com/watch?v=_C4H2gBdyQY)  (results from version 1.5r1)
  
