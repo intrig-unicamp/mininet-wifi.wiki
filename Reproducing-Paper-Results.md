@@ -1,4 +1,4 @@
-### Paper - [Mininet-WiFi: Emulating Software-Defined Wireless Networks](http://dl.ifip.org/db/conf/cnsm/cnsm2015sdn/1570196959.pdf) - Best Paper Award  
+### Paper - [Mininet-WiFi: Emulating Software-Defined Wireless Networks](http://dl.ifip.org/db/conf/cnsm/cnsm2015sdn/1570196959.pdf) - (Best Paper Award!)  
 
 ##### To reproduce the results of the paper you have two alternatives:  
 
