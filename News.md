@@ -1,5 +1,5 @@
 **Version 1.6r1 available!**  
-* First propagation model implemented (_free space propagation model_).  
+* First propagation model implemented (_free-space propagation model_).  
 
 **Version 1.6 available!**  
 * It is possible add multiple wifi interfaces ('antennas') in an AP.  
