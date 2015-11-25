@@ -1,16 +1,16 @@
 ###Creating Network:  
 You can create a simple network (2 STAs and 1 AP) with this command:  
-mininet-wifi>`mn --wifi --ssid=new_ssid --mode=g --channel=1`  
+host$`mn --wifi --ssid=new_ssid --mode=g --channel=1`  
 
-mininet-wifi>`mn --wifi` is mandatoty and the other parameters are optional.  
+host$`mn --wifi` is mandatoty and the other parameters are optional.  
 You can also use just `mn` if you want to work with Mininet and not Mininet-WiFi.
 
 ###Changing Topology Size and Type:  
 The default topology is a single Access Point connected to two Stations. You could change this to a different topo with --topo and pass parameters for that topology’s creation. For example, to verify all-pairs ping connectivity with one Access Point and five Stations:  
-mininet-wifi>`sudo mn --wifi --test pingall --topo single,5`  
+host$`sudo mn --wifi --test pingall --topo single,5`  
 
 Another example, with a linear topology (where each Access Point has one host, and all Access Points connect in a line via wired media):    
-mininet-wifi>`sudo mn --wifi --test pingall --topo linear,5`  
+host$`sudo mn --wifi --test pingall --topo linear,5`  
 
 ###Setting a position to Nodes (only for Stations and Access Points):  
 You can add a station and set its position with: `sta1 = net.addStation( 'sta1', position='10,20,30' )` the position is determined by x,y,z (more details in examples/wifiPosition.py).    
@@ -18,3 +18,8 @@ You can add a station and set its position with: `sta1 = net.addStation( 'sta1',
 Type mininet-wifi>`position sta1` to see the current position of sta1. You can also use mininet-wifi>`distance sta1 sta2` to see the distance between two nodes.  
   
 Note: if the distance between sta and ap is greater than 30 meters they cannot associate by default  (that is normal). We are still working to provide better experience with the position of nodes.
+
+###Verifying wifi properties (only for mobility topologies):  
+mininet-wifi>`info sta1`  
+
+We have implemented the first propagation model and you can see the power received according the (_free-space path loss_) propagation model.    
