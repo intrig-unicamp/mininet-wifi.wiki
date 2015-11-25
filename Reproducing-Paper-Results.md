@@ -10,7 +10,7 @@
 
 ***
 
-### Paper Y:  
+### Extended abstract: Towards an Emulator for Software Defined Wireless Networks
 
 #### Case 1: [Video] (https://www.youtube.com/watch?v=_C4H2gBdyQY)  (results from version 1.5r1)
  
