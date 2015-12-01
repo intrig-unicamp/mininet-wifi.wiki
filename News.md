@@ -1,3 +1,6 @@
+**Version 1.6r2 available!**  
+* Authentication methods supported (wep, wpa, wpa2)  
+
 **Version 1.6r1 available!**  
 * First propagation model implemented (_free-space propagation model_).  
 
