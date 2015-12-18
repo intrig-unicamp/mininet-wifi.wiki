@@ -17,10 +17,10 @@ Resources have been improved: https://www.youtube.com/watch?v=5b2Dp8xrKBM
 _1.5r6:_ You can work with these two approaches: Strongest-signal-first (SSF) and Least-loaded-first (LLF).  
 _1.5r7:_ Code more clear and errors fixed.  
 
-_Strongest-signal-first (SSF):_ Use aprange = number. Example:    
+_Strongest-signal-first (SSF):_ Example:    
  `net.startMobility(startTime=0, model='RandomWayPoint', max_x=100, max_y=100, min_v=0.7, max_v=0.9, AC='ssf')`  
 
-_Least-loaded-first (LLF):_ Use llf=True. Example:  
+_Least-loaded-first (LLF):_ Example:  
 `net.startMobility(startTime=0, model='RandomWayPoint', max_x=100, max_y=100, min_v=0.7, max_v=0.9, AC='llf')`  
 It should balance the overload.
 
