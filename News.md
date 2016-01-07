@@ -1,3 +1,6 @@
+**Version 1.6r5 available!**  
+* Log Distance and Two Ray Ground Propagation Loss Models Supported!
+
 **Version 1.6r4 available!**  
 * Errors Fixed!  
 * New example available: /examples/wifiAccessControl.py    
@@ -6,7 +9,7 @@
 * Authentication methods supported (wep, wpa, wpa2)  
 
 **Version 1.6r1 available!**  
-* First propagation model implemented (_free-space propagation model_).  
+* First propagation model implemented (_Friis Propagation Loss Model_).  
 
 **Version 1.6 available!**  
 * It is possible add multiple wifi interfaces ('antennas') in an AP.  
