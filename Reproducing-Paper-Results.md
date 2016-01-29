@@ -14,7 +14,7 @@
 
 #### Case 1: [Video] (https://www.youtube.com/watch?v=_C4H2gBdyQY)  (results from version 1.5r1)
  
-1. Get the code [here] (https://github.com/intrig-unicamp/mininet-wifi/blob/master/demonstrations/allWirelessNetworksAroundUs.py)  
+1. Get the code [here] (https://github.com/intrig-unicamp/mininet-wifi/blob/master/demos/allWirelessNetworksAroundUs.py)  
 
 2. Execute the code  
 
@@ -34,10 +34,10 @@
 2. mininet-wifi> xterm sta1 h10  
 3. mininet-wifi> sta1 ifstat  
 
-##### in h10 terminal:   
+##### In h10 terminal:   
 4. iperf -s  
 
-##### in sta1 terminal:   
+##### In sta1 terminal:   
 5. iperf -c 192.168.1.254    
 
 ##### Expected results:   
