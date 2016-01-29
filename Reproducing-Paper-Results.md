@@ -39,7 +39,7 @@
 3. mininet-wifi> _sta1 ifstat_  
 
 ##### In h10 terminal:   
-4. _iperf -s _ 
+4. _iperf -s_  
 
 ##### In sta1 terminal:   
 5. _iperf -c 192.168.1.254_    
