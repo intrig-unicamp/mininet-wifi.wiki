@@ -20,6 +20,25 @@
 
 3. mininet-wifi> `xterm sta1 h1`
 
-4. In the station (sta1): `cvlc -vvv v4l2:///dev/video0 --input-slave=alsa://hw:1,0 --mtu 1000 --sout '#transcode{vcodec=mp4v,vb=800,scale=1,acodec=mpga,ab=128,channels=1}: duplicate{dst=display,dst=rtp{sdp=rtsp://10.0.0.10:8080/helmet.sdp}'`
+4. In station (sta1) terminal: `cvlc -vvv v4l2:///dev/video0 --input-slave=alsa://hw:1,0 --mtu 1000 --sout '#transcode{vcodec=mp4v,vb=800,scale=1,acodec=mpga,ab=128,channels=1}: duplicate{dst=display,dst=rtp{sdp=rtsp://10.0.0.10:8080/helmet.sdp}'`
 
-5. And finally in the host (h1): `cvlc rtsp://10.0.0.10:8080/helmet.sdp`
+5. And finally in the host (h1) terminal: `cvlc rtsp://10.0.0.10:8080/helmet.sdp`
+
+***
+
+### Paper - (In Progress)  
+
+#### Case 1 (Multipath TCP): You have to install [mptcp] (www.multipath-tcp.org) and _ifstat_ to reproduce this use case.   
+
+1. python demos/mptcp.py   
+2. mininet-wifi> xterm sta1 h10  
+3. mininet-wifi> sta1 ifstat  
+
+##### in h10 terminal:   
+4. iperf -s  
+
+##### in sta1 terminal:   
+5. iperf -c 192.168.1.254    
+
+##### Expected results:   
+![iperf](http://www.ramonfontes.com/mininetwifi/iperf_mptcp.png)   
