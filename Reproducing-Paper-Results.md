@@ -35,7 +35,7 @@
 
 ##### Starting the environment:  
 1. _python demos/mptcp.py_   
-2. mininet-wifi> _xterm sta1 h10  _
+2. mininet-wifi> _xterm sta1 h10_  
 3. mininet-wifi> _sta1 ifstat_  
 
 ##### In h10 terminal:   
