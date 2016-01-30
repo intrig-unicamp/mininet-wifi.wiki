@@ -44,5 +44,4 @@
 ##### In sta1 terminal:   
 5. _iperf -c 192.168.1.254_    
 
-##### Expected results:   
-![iperf](http://www.ramonfontes.com/mininetwifi/iperf_mptcp.png)   
+   
