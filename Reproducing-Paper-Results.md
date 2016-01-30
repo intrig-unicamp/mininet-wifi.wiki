@@ -44,7 +44,7 @@
 ##### In sta1 terminal:   
 5. _iperf -c 192.168.1.254_    
 
-##### Expected results:   
+##### Topology:   
 ![topology](http://www.ramonfontes.com/mininetwifi/mptcp_topology.png)
 
 ##### Expected results:   
