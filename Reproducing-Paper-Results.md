@@ -45,7 +45,7 @@
 5. _iperf -c 192.168.1.254_    
 
 ##### Topology:   
-![topology](http://www.ramonfontes.com/mininetwifi/mptcp_topology.png)
+![topology](http://www.ramonfontes.com/mininetwifi/topology_mptcp.png)
 
 ##### Expected results:   
 ![iperf](http://www.ramonfontes.com/mininetwifi/iperf_mptcp_result.png)
