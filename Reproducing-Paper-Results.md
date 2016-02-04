@@ -34,15 +34,15 @@
 ./pox.py forwarding.l2_learning openflow.spanning_tree --hold-down log.level --DEBUG samples.pretty_log   openflow.discovery host_tracker info.packet_dump   
 
 ##### Starting the environment:  
-1. _python demos/mptcp.py_   
-2. mininet-wifi> _xterm sta1 h10_  
-3. mininet-wifi> _sta1 ifstat_  
+1. `python demos/mptcp.py`   
+2. mininet-wifi> `xterm sta1 h10`  
+3. mininet-wifi> `sta1 ifstat`  
 
 ##### In h10 terminal:   
-4. _iperf -s_  
+4. `iperf -s`  
 
 ##### In sta1 terminal:   
-5. _iperf -c 192.168.1.254_    
+5. `iperf -c 192.168.1.254`    
 
 ##### Topology:   
 ![topology](http://www.ramonfontes.com/mininetwifi/topology_mptcp.png)
