@@ -31,7 +31,7 @@
 #### Case 1 (Multipath TCP): You have to install [mptcp] (www.multipath-tcp.org) and _ifstat_ to reproduce this use case. In order to allow the communication we used pox controller with _spanning tree_ enabled.  
 
 ##### This command can be used to enable spanning tree:    
-./pox.py forwarding.l2_learning openflow.spanning_tree --hold-down log.level --DEBUG samples.pretty_log   openflow.discovery host_tracker info.packet_dump   
+`./pox.py forwarding.l2_learning openflow.spanning_tree --hold-down log.level --DEBUG samples.pretty_log   openflow.discovery host_tracker info.packet_dump`   
 
 ##### Starting the environment:  
 1.`python demos/mptcp.py`   
