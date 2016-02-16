@@ -1,3 +1,7 @@
+**Version 1.6r6 available!**  
+* More support to ad hoc!  
+* Some Errors Fixed   
+
 **Version 1.6r5 available!**  
 * Log Distance and Two Ray Ground Propagation Loss Models Supported!
 
