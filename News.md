@@ -1,5 +1,5 @@
 **Version 1.6r6 available!**  
-* More support to ad hoc!  
+* More support to ad hoc  
 * Some Errors Fixed   
 
 **Version 1.6r5 available!**  
