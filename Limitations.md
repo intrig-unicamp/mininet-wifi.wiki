@@ -1,4 +1,4 @@
 ### Mininet-WiFi has the following limitations:
 
 
-> * It not allows you work with WDS.   
+> * It not allow you work with WDS.   
