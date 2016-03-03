@@ -5,6 +5,7 @@
 * [Is handover supported by Mininet-WiFi?](#handover) 
 * [What is the default mode of APs and STAs (a, b, g or n)?](#defaultmode)  
 * [Which mobility models could I use?](#mobilitymodels)  
+* [Which propagation models could I use?](#propagationmodels)  
   
   
 ***
@@ -24,3 +25,7 @@ The default mode is g.
 <a name="mobilitymodels"/>
 ### Which mobility models could I use?  
 The available models are: RandomWalk, TruncatedLevyWalk, RandomDirection, RandomWaypoint, GaussMarkov.  
+  
+<a name="propagationmodels"/>
+### Which propagation models could I use?  
+The available models are: FriisPropagationLossModel, TwoRayGroundPropagationLossModel and logDistancePropagationLossModel
