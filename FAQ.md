@@ -11,7 +11,7 @@
   
 <a name="wirelessiface"/>
 ### Is it possible add more than one wireless interface for Stations?
-Yes, but you have to use a script and set up a value for wirelessRadios. This value needs to be equals to total number of wireless interfaces which the topology has.
+Yes, but you have to use a script and set a value for wlans.  
 
 <a name="handover"/>
 ### Is handover supported by Mininet-WiFi?
