@@ -1,3 +1,10 @@
+**Version 1.6r8 available!**  
+* Mobility support to adhoc/mesh networks     
+* Some Errors Fixed   
+
+**Version 1.6r7 available!**  
+* Some Errors Fixed   
+
 **Version 1.6r6 available!**  
 * More support to ad hoc  
 * Some Errors Fixed   
