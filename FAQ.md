@@ -1,7 +1,6 @@
 **Frequently Asked Questions (FAQs)**
 ***
 
-* [Could I set any label for APs and STAs?](#label) 
 * [Is it possible add more than one wireless interface for Stations?](#wirelessiface) 
 * [Is handover supported by Mininet-WiFi?](#handover) 
 * [What is the default mode of APs and STAs (a, b, g or n)?](#defaultmode)  
@@ -9,9 +8,6 @@
   
   
 ***
-<a name="label"/>
-### Could I set any label for APs and STAs?
-No, you could not set a different label for APs and STAs.   
   
 <a name="wirelessiface"/>
 ### Is it possible add more than one wireless interface for Stations?
