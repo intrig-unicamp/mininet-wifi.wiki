@@ -1,3 +1,7 @@
+**Version 1.8 available!**  
+* Initial implementation for VANETs
+* Some Errors Fixed 
+
 **Version 1.6r8 available!**  
 * Mobility support to adhoc/mesh networks     
 * Some Errors Fixed   
