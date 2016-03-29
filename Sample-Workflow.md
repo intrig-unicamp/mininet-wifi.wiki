@@ -22,4 +22,12 @@ Note: if the distance between sta and ap is greater than 30 meters they cannot a
 ###Verifying wifi properties (only for mobility scenarios):  
 mininet-wifi>`info sta1`  
 
-We have implemented the first propagation model and you can see the power received according the (_free-space path loss_) propagation model.    
+We have implemented the first propagation model and you can see the power received according the (_free-space path loss_) propagation model.
+    
+####Others useful commands:  
+mininet-wifi>`py sta1.associatedAp`   #to get the AP that a specific station is associated    
+mininet-wifi>`py sta1.frequency`   #to get the frequency   
+mininet-wifi>`py sta1.txpower`   #to get the Tx Power  
+mininet-wifi>`py sta1.rssi`   #to get the rssi   
+mininet-wifi>`py sta1.ssid`   #to get the ssid  
+mininet-wifi>`py ap1.nAssociatedStations`  #to get the number of stations associated to a specific AP    
