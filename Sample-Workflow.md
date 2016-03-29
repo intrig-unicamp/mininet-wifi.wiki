@@ -30,4 +30,5 @@ mininet-wifi>`py sta1.frequency`   #to get the frequency
 mininet-wifi>`py sta1.txpower`   #to get the Tx Power  
 mininet-wifi>`py sta1.rssi`   #to get the rssi   
 mininet-wifi>`py sta1.ssid`   #to get the ssid  
+mininet-wifi>`py sta1.inRangeAPs`  #to get the APs in range       
 mininet-wifi>`py ap1.nAssociatedStations`  #to get the number of stations associated to a specific AP    
