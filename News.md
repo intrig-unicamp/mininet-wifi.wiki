@@ -40,7 +40,6 @@ _Strongest-signal-first (SSF):_ Example:
 
 _Least-loaded-first (LLF):_ Example:  
 `net.startMobility(startTime=0, model='RandomWayPoint', max_x=100, max_y=100, min_v=0.7, max_v=0.9, AC='llf')`  
-It should balance the overload.
 
 
 **Version 1.4 available!**  
