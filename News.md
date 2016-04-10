@@ -1,6 +1,3 @@
-**Version 1.8r2 available!**  
-* Errors fixed  
-
 **Version 1.8 available!**  
 * Initial implementation for VANETs
 * Some Errors Fixed 
