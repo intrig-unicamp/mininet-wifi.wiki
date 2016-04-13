@@ -1,4 +1,5 @@
 ### Mininet-WiFi has the following limitations:
 
 
-> * It not allow you work with WDS.   
+> *You cannot handle with packets that go out to the incoming port   
+> *It not allow you work with WDS.   
