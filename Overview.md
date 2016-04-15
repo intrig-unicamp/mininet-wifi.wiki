@@ -2,3 +2,15 @@ Mininet-WiFi is a fork of Mininet extended to support WiFi by adding virtulalize
 
 ![Scheme](http://ramonfontes.com/mininetwifi/scheme.png)  
 **Figure 1.** Mininet-WiFi's Scheme.   
+
+## Structure  
+mininet/**wifiAccessPoint** - all information related to AP  
+mininet/**wifiAssociationControl** - Association Control techniques  
+mininet/**wifiChannel** - link details (including interference)    
+mininet/**wifiDevices** - configuration of real devices     
+wifiEmulationEnvironment  
+mininet/**wifiMeshRouting** - wireless mesh routing  
+mininet/**wifiMobilityModels** - mobility models  
+wifiParameters  
+mininet/**wifiPlot** - how to plot graphs  
+mininet/**wifiPropagationModels** - propagation models  
