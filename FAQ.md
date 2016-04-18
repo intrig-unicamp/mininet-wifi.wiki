@@ -3,7 +3,7 @@
 
 * [Error message: IndexError: list index out of range](#errorindex)
 * [Error message: IOError: [Errno 19] No such device](#errordevice)
-* [Is it possible add more than one wireless interface for Stations?](#wirelessiface) 
+* [Is it possible add more than one wireless interface in Stations?](#wirelessiface) 
 * [Is handover supported by Mininet-WiFi?](#handover) 
 * [What is the default mode of APs and STAs (a, b, g or n)?](#defaultmode)  
 * [Which mobility models could I use?](#mobilitymodels)  
@@ -20,8 +20,8 @@ Run `sudo mn -c` to fix it.
 Run `sudo mn -c` to fix it.  
   
 <a name="wirelessiface"/>
-### Is it possible add more than one wireless interface for Stations?
-Yes, but you have to use a script and set a value to wlans parameter.  
+### Is it possible add more than one wireless interface in Stations?
+Yes, but you have to use a script and set a value to _wlans_ parameter. See [https://github.com/intrig-unicamp/mininet-wifi/blob/master/examples/multipleWlan.py](https://github.com/intrig-unicamp/mininet-wifi/blob/master/examples/multipleWlan.py).    
 
 <a name="handover"/>
 ### Is handover supported by Mininet-WiFi?
