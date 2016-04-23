@@ -2,7 +2,7 @@
 * [[FAQ | https://github.com/intrig-unicamp/mininet-wifi/wiki/FAQ]]
 * [[Sample Workflow | https://github.com/intrig-unicamp/mininet-wifi/wiki/Sample-Workflow]]
 * [[Overview | https://github.com/intrig-unicamp/mininet-wifi/wiki/Overview]]
-* [[Tutorial | https://github.com/intrig-unicamp/mininet-wifi/Tutorial]]
+* [[Tutorial | https://github.com/intrig-unicamp/mininet-wifi/wiki/Tutorial]]
 
 ***
 * [[Demos | https://github.com/intrig-unicamp/mininet-wifi/wiki/Demos]]
