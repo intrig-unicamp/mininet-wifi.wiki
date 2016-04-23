@@ -907,7 +907,7 @@ I am looking for an OpenFlow controller that will support WiFi switches using Op
 
 [mn-wifi-graph-200.png]: mn-wifi-graph-200.png width=489px height=369px
 
-[mn-wifi-008.png]: mn-wifi-008.png width=668px height=326px
+[mn-wifi-008.png]: https://github.com/ramonfontes/miscellaneous/blob/master/tutorialByBrian/mn-wifi-008.png width=668px height=326px
 
 [mn-wifi-010.png]: mn-wifi-010.png width=722px height=447px
 
