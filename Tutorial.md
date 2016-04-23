@@ -1,6 +1,5 @@
-Title: Blog posts - 2016
-Author: Brian Linkletter
-Base Header Level: 1
+Author: Brian Linkletter - From http://www.brianlinkletter.com/mininet-wifi-software-defined-network-emulator-supports-wifi-networks  
+
 
 [Mininet-WiFi](https://github.com/intrig-unicamp/mininet-wifi) is a fork of the [Mininet SDN network emulator](http://www.brianlinkletter.com/tag/mininet/). The Mininet-WiFi developers extended the functionality of Mininet by adding virtualized WiFi stations and access points based on the standard Linux wireless drivers and the 80211_hwsim wireless simulation driver. They also added classes to support the addition of these wireless devices in a Mininet network scenario and to emulate the attributes of a mobile station such as position and movement relative to the access points.
 
