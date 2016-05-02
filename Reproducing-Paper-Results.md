@@ -52,4 +52,6 @@
 
 ### Paper - (In Progress)  
 1. Getting the code [here] (https://github.com/intrig-unicamp/mininet-wifi/blob/master/demos/meshMobilityModel.py)  
-2. Executing the code`py meshMobilityModel.py`  
+2. Executing the code: `py meshMobilityModel.py`  
+3.  
+4.  
