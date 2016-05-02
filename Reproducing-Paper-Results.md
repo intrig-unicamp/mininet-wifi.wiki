@@ -53,7 +53,7 @@
 ### Paper - (In Progress)  
 
 ####Requirements to reproduce:  
-1. You have to use a Virtual Machine  
+1. You have to use a Virtual Machine - one interface mode nat enabled.   
 1. USB WiFi dongle - attached to the Virtual Machine  
 
 ####Important (changes in the code):  
