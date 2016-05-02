@@ -57,6 +57,7 @@
 ####Requirements to reproduce:  
 1. You have to use a Virtual Machine - one interface mode nat enabled.   
 1. USB WiFi dongle - attached to the Virtual Machine  
+1. Floodlight OpenFlow controller - latest version   
 1. ofsoftswitch13 - https://github.com/CPqD/ofsoftswitch13  
 1. Speedtest-cli  
 
@@ -72,5 +73,5 @@ e.g. net.addOfDataPath('ap3', '**wlan0**')
 2. Executing the code: `sudo py meshMobilityModel.py`  
 3. Now, stations should be able to communicate with the Internet 
 4. You can use any station connected to any Access Point and try it out:  
-   mininet-wifi>`xterm stX` and run `speedtest_cli.py`  
+   mininet-wifi>`xterm stX` and run `speedtest_cli.py` - Using speedtest_cli you test Download and Upload speed of your internet connection. The available bandwidth is controlled by OpenFlow meter entries.     
 4. You can use any mobile device to communicate with stations in Mininet-WiFi and also the Internet if the device is associated to the Access Point.   
