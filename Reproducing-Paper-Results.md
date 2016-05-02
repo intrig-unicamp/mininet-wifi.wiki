@@ -53,5 +53,5 @@
 ### Paper - (In Progress)  
 1. Getting the code [here] (https://github.com/intrig-unicamp/mininet-wifi/blob/master/demos/meshMobilityModel.py)  
 2. Executing the code: `sudo py meshMobilityModel.py`  
-3.  
-4.  
+3. Now, stations should be able to communicate with the Internet 
+4. You can use any mobile device to communicate with stations in Mininet-WiFi and also Internet if the device is associated to the Access Point.   
