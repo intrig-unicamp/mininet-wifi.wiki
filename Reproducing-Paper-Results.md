@@ -62,6 +62,8 @@ e.g. phyap1 = net.addPhysicalBaseStation( 'phyap1', ssid= 'ap-ssid1', mode= 'g',
 * You have to set the existing wlan interface of your VM:  
 e.g. net.addOfDataPath('ap3', '**wlan0**')  
 
+![](https://github.com/ramonfontes/miscellaneous/blob/master/paper1/image.png)
+
 1. Getting the code [here] (https://github.com/intrig-unicamp/mininet-wifi/blob/master/demos/meshMobilityModel.py)  
 2. Executing the code: `sudo py meshMobilityModel.py`  
 3. Now, stations should be able to communicate with the Internet 
