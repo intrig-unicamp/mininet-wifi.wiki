@@ -56,7 +56,7 @@
 a) You have to use a Virtual Machine:
 b) USB WiFi dongle - attached to the Virtual Machine  
 
-Important (some changes in the code):  
+####Important (changes in the code):  
 i) You have to set the wlan interface created by your USB WiFi dongle:  
 e.g. phyap1 = net.addPhysicalBaseStation( 'phyap1', ssid= 'ap-ssid1', mode= 'g', channel= '6', position='170,185,0', wlan='**wlan1**' )  
 (ii) You have to set the existing wlan interface of your VM:  
