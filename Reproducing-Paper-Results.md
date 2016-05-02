@@ -51,7 +51,18 @@
 ![iperf](http://www.ramonfontes.com/mininetwifi/iperf_mptcp_result.png)
 
 ### Paper - (In Progress)  
+
+####Requirements to reproduce:  
+a) You have to use a Virtual Machine:
+b) USB WiFi dongle - attached to the Virtual Machine  
+
+Important (some changes in the code):  
+i) You have to set the wlan interface created by your USB WiFi dongle: 
+e.g. phyap1 = net.addPhysicalBaseStation( 'phyap1', ssid= 'ap-ssid1', mode= 'g', channel= '6', position='170,185,0', wlan='**wlan1**' )  
+(ii) You have to set the existing wlan interface of your VM:
+e.g. net.addOfDataPath('ap3', '**wlan0**')  
+
 1. Getting the code [here] (https://github.com/intrig-unicamp/mininet-wifi/blob/master/demos/meshMobilityModel.py)  
 2. Executing the code: `sudo py meshMobilityModel.py`  
 3. Now, stations should be able to communicate with the Internet 
-4. You can use any mobile device to communicate with stations in Mininet-WiFi and also Internet if the device is associated to the Access Point.   
+4. You can use any mobile device to communicate with stations in Mininet-WiFi and also the Internet if the device is associated to the Access Point.   
