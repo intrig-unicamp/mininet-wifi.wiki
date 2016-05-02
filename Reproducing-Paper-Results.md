@@ -57,6 +57,7 @@
 ####Requirements to reproduce:  
 1. You have to use a Virtual Machine - one interface mode nat enabled.   
 1. USB WiFi dongle - attached to the Virtual Machine  
+1. ofsoftswitch13  
 
 ####Important (changes in the code):  
 * You have to set the wlan interface created by your USB WiFi dongle:  
