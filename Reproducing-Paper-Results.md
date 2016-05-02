@@ -72,6 +72,5 @@ e.g. net.addOfDataPath('ap3', '**wlan0**')
 2. Executing the code: `sudo py meshMobilityModel.py`  
 3. Now, stations should be able to communicate with the Internet 
 4. You can use any station connected to any Access Point and try it out:  
-   mininet-wifi>`xterm stX`  
-   run `speedtest_cli.py`  
+   mininet-wifi>`xterm stX` and run `speedtest_cli.py`  
 4. You can use any mobile device to communicate with stations in Mininet-WiFi and also the Internet if the device is associated to the Access Point.   
