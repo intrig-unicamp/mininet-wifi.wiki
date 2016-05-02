@@ -57,7 +57,8 @@
 ####Requirements to reproduce:  
 1. You have to use a Virtual Machine - one interface mode nat enabled.   
 1. USB WiFi dongle - attached to the Virtual Machine  
-1. ofsoftswitch13  
+1. ofsoftswitch13 - https://github.com/CPqD/ofsoftswitch13  
+1. Speedtest-cli  
 
 ####Important (changes in the code):  
 * You have to set the wlan interface created by your USB WiFi dongle:  
@@ -70,4 +71,7 @@ e.g. net.addOfDataPath('ap3', '**wlan0**')
 1. Getting the code [here] (https://github.com/intrig-unicamp/mininet-wifi/blob/master/demos/meshMobilityModel.py)  
 2. Executing the code: `sudo py meshMobilityModel.py`  
 3. Now, stations should be able to communicate with the Internet 
+4. You can use any station connected to any Access Point and try it out:  
+   mininet-wifi>`xterm stX`  
+   run `speedtest_cli.py`  
 4. You can use any mobile device to communicate with stations in Mininet-WiFi and also the Internet if the device is associated to the Access Point.   
