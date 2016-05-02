@@ -34,7 +34,7 @@
 `./pox.py forwarding.l2_learning openflow.spanning_tree --hold-down log.level --DEBUG samples.pretty_log   openflow.discovery host_tracker info.packet_dump`   
 
 ##### Starting the environment:  
-1.`python demos/mptcp.py`   
+1.`sudo python demos/mptcp.py`   
 2. mininet-wifi> `xterm sta1 h10`  
 3. mininet-wifi> `sta1 ifstat`  
 
@@ -52,6 +52,6 @@
 
 ### Paper - (In Progress)  
 1. Getting the code [here] (https://github.com/intrig-unicamp/mininet-wifi/blob/master/demos/meshMobilityModel.py)  
-2. Executing the code: `py meshMobilityModel.py`  
+2. Executing the code: `sudo py meshMobilityModel.py`  
 3.  
 4.  
