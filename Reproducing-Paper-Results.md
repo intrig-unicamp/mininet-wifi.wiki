@@ -51,5 +51,5 @@
 ![iperf](http://www.ramonfontes.com/mininetwifi/iperf_mptcp_result.png)
 
 ### Paper - (In Progress)  
-1. Get the code [here] (https://github.com/intrig-unicamp/mininet-wifi/blob/master/demos/meshMobilityModel.py)  
-2. `xxxxxxxxxxxxx`  
+1. Getting the code [here] (https://github.com/intrig-unicamp/mininet-wifi/blob/master/demos/meshMobilityModel.py)  
+2. Executing the code`py meshMobilityModel.py`  
