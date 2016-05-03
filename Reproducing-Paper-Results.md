@@ -67,7 +67,7 @@ e.g. phyap1 = net.addPhysicalBaseStation( 'phyap1', ssid= 'ap-ssid1', mode= 'g',
 * You have to set the existing wlan interface of your VM:  
 e.g. net.addOfDataPath('ap3', '**wlan0**')  
 
-![](https://github.com/ramonfontes/miscellaneous/blob/master/paper1/imae.png)
+![](https://github.com/ramonfontes/miscellaneous/blob/master/paper1/image.png)
 
 1. Getting the code [here] (https://github.com/intrig-unicamp/mininet-wifi/blob/master/demos/hybridVirtualPhysical.py)  
 1. Executing the Floodlight OpenFlow controller: `java -jar target/floodlight.jar`  
