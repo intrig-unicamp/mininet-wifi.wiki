@@ -74,5 +74,5 @@ e.g. net.addOfDataPath('ap3', '**wlan0**')
 1. Executing the code: `sudo py hybridVirtualPhysical.py`  
 1. Now, stations should be able to communicate with the Internet 
 1. You can use any station connected to any Access Point and try it out:  
-   mininet-wifi>`xterm stX` and run `speedtest-cli.py` - Using speedtest-cli you test Download and Upload speed of your internet connection. The available bandwidth is controlled by OpenFlow meter entries.     
+   mininet-wifi>`xterm staX` and run `speedtest-cli` - Using speedtest-cli you test Download and Upload speed of your internet connection. The available bandwidth is controlled by OpenFlow meter entries.     
 1. You can use any mobile device to communicate with stations in Mininet-WiFi and also the Internet if the device is associated to the Access Point.   
