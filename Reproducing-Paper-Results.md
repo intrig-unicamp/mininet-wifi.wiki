@@ -60,6 +60,7 @@
 1. Floodlight OpenFlow controller - latest version   
 1. ofsoftswitch13 - https://github.com/CPqD/ofsoftswitch13  
 1. Speedtest-cli  
+1. It is a good idea disable the network manager (service network-manager stop)  
 
 ####Important (changes in the code):  
 * You have to set the wlan interface created by your USB WiFi dongle:  
