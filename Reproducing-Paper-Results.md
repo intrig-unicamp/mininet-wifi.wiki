@@ -54,6 +54,8 @@
 
 ### Paper - (In Progress)  
 
+#### Note: We noticed that for some reason the AP stops working after few minutes when a mobile device is connected to the VM. So, we update the code in order to allow you reproduce this case using the host instead of VM.  
+
 ####Requirements to reproduce:  
 1. You have to use a Virtual Machine - one interface mode nat enabled.   
 1. USB WiFi dongle - attached to the Virtual Machine  
