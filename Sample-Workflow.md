@@ -17,13 +17,9 @@ You can add a station and set its position with: `sta1 = net.addStation( 'sta1',
   
 Type mininet-wifi>`position sta1` to see the current position of sta1. You can also use mininet-wifi>`distance sta1 sta2` to see the distance between two nodes.  
   
-Note: if the distance between sta and ap is greater than 30 meters they cannot associate by default  (that is normal). We are still working to provide better experience with the position of nodes.
-
 ###Verifying wifi properties (only for mobility scenarios):  
 mininet-wifi>`info sta1`  
 
-We have implemented the first propagation model and you can see the power received according the (_free-space path loss_) propagation model.
-    
 ####Others useful commands:  
 mininet-wifi>`py ap1.nAssociatedStations`  #to get the number of stations associated to AP1    
 mininet-wifi>`py sta1.associatedAp`   #to get the AP that a specific station is associated    
