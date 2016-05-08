@@ -5,6 +5,7 @@
 * [[Tutorial | https://github.com/intrig-unicamp/mininet-wifi/wiki/Tutorial]]
 
 ***
+* [[Citation | https://github.com/intrig-unicamp/mininet-wifi/wiki/Citation]]
 * [[Demos | https://github.com/intrig-unicamp/mininet-wifi/wiki/Demos]]
 * [[Download | http://intrig.dca.fee.unicamp.br/index.php/projects/projects.html]]
 * [[Limitations |  https://github.com/intrig-unicamp/mininet-wifi/wiki/Limitations]]
