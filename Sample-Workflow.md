@@ -25,13 +25,13 @@ mininet-wifi>`info sta1`
 We have implemented the first propagation model and you can see the power received according the (_free-space path loss_) propagation model.
     
 ####Others useful commands:  
+mininet-wifi>`py ap1.nAssociatedStations`  #to get the number of stations associated to AP1    
 mininet-wifi>`py sta1.associatedAp`   #to get the AP that a specific station is associated    
 mininet-wifi>`py sta1.frequency`   #to get the frequency   
 mininet-wifi>`py sta1.txpower`   #to get the Tx Power  
 mininet-wifi>`py sta1.rssi`   #to get the rssi   
 mininet-wifi>`py sta1.ssid`   #to get the ssid  
 mininet-wifi>`py sta1.inRangeAPs`  #to get the APs in range       
-mininet-wifi>`py ap1.nAssociatedStations`  #to get the number of stations associated to AP1    
 mininet-wifi>`py sta1.moveAssociationTo('sta1-wlan0', 'ap1')` #for changing the associated AP  
 mininet-wifi>`py sta1.moveStationTo('40,20,40')` #for changing the position  
 mininet-wifi>`py sta.setRange(100)` #for changing the signal range  
