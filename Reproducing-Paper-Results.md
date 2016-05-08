@@ -50,7 +50,7 @@ mininet-wifi>`sh ovs-ofctl dump-flows ap1`
 `sudo python examples/wifiStationsAndHosts.py`  
 mininet-wifi>`sta1 ping h3`  
 
-#### Case 4 - Working in runtime    
+#### Case 4 - Changes at runtime    
 `sudo python examples/wifiPosition.py`  
 mininet-wifi>`sta1 iwconfig` 
 mininet-wifi>`sta1 ping sta2`  
