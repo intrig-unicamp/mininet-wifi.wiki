@@ -37,6 +37,7 @@ mininet-wifi>`py sta1.moveStationTo('40,20,40')` #for changing the position
 mininet-wifi>`py sta.setRange(100)` #for changing the signal range  
 
 ###Propagation Models   
+The graphs presented below are result of a simple test between one station and one AP.  
 
 ####Expected results:  
 
