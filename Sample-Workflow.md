@@ -40,4 +40,4 @@ mininet-wifi>`py sta.setRange(100)` #for changing the signal range
 
 Expected results for supported Propagation Models   
 
-![](https://github.com/ramonfontes/miscellaneous/blob/master/propagationModels/friis.eps)
+![](https://github.com/ramonfontes/miscellaneous/blob/master/propagationModels/friis.png)
