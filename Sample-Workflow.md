@@ -35,3 +35,9 @@ mininet-wifi>`py sta1.inRangeAPs`  #to get the APs in range
 mininet-wifi>`py sta1.moveAssociationTo('sta1-wlan0', 'ap1')` #for changing the associated AP  
 mininet-wifi>`py sta1.moveStationTo('40,20,40')` #for changing the position  
 mininet-wifi>`py sta.setRange(100)` #for changing the signal range  
+
+###Propagation Models   
+
+Expected results for supported Propagation Models   
+
+![](https://github.com/ramonfontes/miscellaneous/blob/master/propagationModels/friis.eps)
