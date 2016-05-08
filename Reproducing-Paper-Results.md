@@ -12,7 +12,7 @@
 
 ### Extended abstract - [Towards an Emulator for Software Defined Wireless Networks](http://switchon.ampath.net/wp-content/uploads/2015/08/switchon-proceedings_s.pdf)
 
-#### Case 1: [Video] (https://www.youtube.com/watch?v=_C4H2gBdyQY)  (results from version 1.5r1)
+#### Case 1: [Video] (https://www.youtube.com/watch?v=_C4H2gBdyQY)  (expected results from version 1.5r1)
  
 1. Get the code [here] (https://github.com/intrig-unicamp/mininet-wifi/blob/master/demos/allWirelessNetworksAroundUs.py)  
 
