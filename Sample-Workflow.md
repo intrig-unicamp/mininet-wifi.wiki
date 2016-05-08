@@ -41,4 +41,8 @@ The graphs presented below are result of a simple test between one station and o
 
 ####Expected results:  
 
-![](https://github.com/ramonfontes/miscellaneous/blob/master/propagationModels/friis.png)
+![](https://github.com/ramonfontes/miscellaneous/blob/master/propagationModels/friis.png)   
+
+![](https://github.com/ramonfontes/miscellaneous/blob/master/propagationModels/tworayground.png)   
+
+![](https://github.com/ramonfontes/miscellaneous/blob/master/propagationModels/logdistance.png)   
