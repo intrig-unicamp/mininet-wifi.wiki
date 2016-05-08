@@ -32,6 +32,6 @@ mininet-wifi>`py sta1.rssi`   #to get the rssi
 mininet-wifi>`py sta1.ssid`   #to get the ssid  
 mininet-wifi>`py sta1.inRangeAPs`  #to get the APs in range       
 mininet-wifi>`py ap1.nAssociatedStations`  #to get the number of stations associated to AP1    
-mininet-wifi>`sta1.moveAssociationTo('sta1-wlan0', 'ap1')` #for changing the associated AP  
-mininet-wifi>`sta1.moveStationTo('40,20,40')` #for changing the position  
-mininet-wifi>`sta.setRange(100)` #for changing the signal range  
+mininet-wifi>`py sta1.moveAssociationTo('sta1-wlan0', 'ap1')` #for changing the associated AP  
+mininet-wifi>`py sta1.moveStationTo('40,20,40')` #for changing the position  
+mininet-wifi>`py sta.setRange(100)` #for changing the signal range  
