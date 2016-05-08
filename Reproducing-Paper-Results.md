@@ -41,16 +41,20 @@ mininet-wifi>`sta1 ping h3`
 mininet-wifi>`sh ovs-ofctl dump-flows ap1`  
 
 #### Case 3 - Changing the controller (from reference to external controller)  
-**Open the code examples/wifiStationsAndHosts.py**  
-1. net = Mininet( controller=Controller, link=TCLink, switch=OVSKernelSwitch )  
-   net = Mininet( controller=RemoteController, link=TCLink, switch=OVSKernelSwitch )  
-1. c0 = net.addController('c0', controller=Controller, ip='127.0.0.1' )  
-   c0 = net.addController('c0', controller=RemoteController, ip='127.0.0.1' )  
+**Open the code examples/wifiStationsAndHosts.py and make the following changes**  
+1. net = Mininet( controller=**Controller**, link=TCLink, switch=OVSKernelSwitch )  
+   net = Mininet( controller=**RemoteController**, link=TCLink, switch=OVSKernelSwitch )  
+1. c0 = net.addController('c0', controller=**Controller**, ip='127.0.0.1' )  
+   c0 = net.addController('c0', controller=**RemoteController**, ip='127.0.0.1' )  
 
 `sudo python examples/wifiStationsAndHosts.py` 
 mininet-wifi>`sta1 ping h3`  
 
 #### Case 4 - Bridging physical and virtual emulated environments   
+
+
+
+***
 
 ### Paper - (In Progress)  
 
