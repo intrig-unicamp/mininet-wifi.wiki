@@ -26,7 +26,7 @@
 
 ***
 
-### DEMO - (Mininet-WiFi: Emulação de Redes Sem Fio Definidas por Software com suporte a Mobilidade)  
+### DEMO - Mininet-WiFi: Emulação de Redes Sem Fio Definidas por Software com suporte a Mobilidade  
 #### Case 1 - Simple test  
 `sudo mn --wifi`  
 mininet-wifi>`sta1 ping sta2`  
