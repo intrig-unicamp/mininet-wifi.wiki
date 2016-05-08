@@ -8,4 +8,4 @@
 * Fontes, R. R., Rothenberg, C. E. Towards an Emulator for Software-Defined Wireless Networks. In: SwitchOn 2015, São Paulo – SP – Brazil. [ [[Proceedings | http://switchon.ampath.net/wp-content/uploads/2015/08/switchon-proceedings_s.pdf]] ] [ [[Presentation | http://www.ramonfontes.com/mininetwifi/presentationSwitchOn.pdf]] ]  
 
 **DEMO** 
-* Ramon Fontes and Christian Esteve Rothenberg. _Mininet-WiFi: Emulação de Redes Sem Fio Definidas por Software com suporte a Mobilidade_. In Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos (SBRC 2016) - Salão de Ferramentas, 2016, Salvador - BA - Brazil.
+* Ramon Fontes and Christian Esteve Rothenberg. _Mininet-WiFi: Emulação de Redes Sem Fio Definidas por Software com suporte a Mobilidade_. In Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos (SBRC 2016) - Salão de Ferramentas, 2016, Salvador - BA - Brazil. [ Proceedings ] [ Paper ]
