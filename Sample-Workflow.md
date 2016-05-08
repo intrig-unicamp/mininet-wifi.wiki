@@ -12,7 +12,7 @@ host$`sudo mn --wifi --test pingall --topo single,5`
 Another example, with a linear topology (where each Access Point has one host, and all Access Points connect in a line via wired media):    
 host$`sudo mn --wifi --test pingall --topo linear,5`  
 
-###Defining position of the Nodes (only for Stations and Access Points):  
+###Defining position of Nodes (only for Stations and Access Points):  
 You can add a station and set its position with: `sta1 = net.addStation( 'sta1', position='10,20,30' )` the position is determined by x,y,z (more details in examples/wifiPosition.py).    
   
 Type mininet-wifi>`position sta1` to see the current position of sta1. You can also use mininet-wifi>`distance sta1 sta2` to see the distance between two nodes.  
