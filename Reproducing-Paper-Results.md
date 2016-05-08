@@ -52,7 +52,7 @@ mininet-wifi>`sta1 ping h3`
 
 #### Case 4 - Changes at runtime    
 `sudo python examples/wifiPosition.py`  
-mininet-wifi>`sta1 iwconfig` 
+mininet-wifi>`sta1 iwconfig`  
 mininet-wifi>`sta1 ping sta2`  
 mininet-wifi>`py sta1.moveStationTo('70,40,0')`  
 mininet-wifi>`sta1 iwconfig`  
@@ -62,8 +62,8 @@ mininet-wifi>`sta1 iwconfig`
 mininet-wifi>`sta1 ping sta2`  
 
 #### Case 5 - Bridging physical and virtual emulated environments   
-
-
+`sudo python demos/sbrc.py`  
+At this moment users attending the conference will be invited to connect their mobile devices into the physical/emulated environment.  
 
 ***
 
