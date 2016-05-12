@@ -4,9 +4,9 @@
 
 
 ####Users of Mininet-WiFi
-* [Dr. Chih-Heng Ke  Department of Computer Science and Information Engineering, National Quemoy University, Kinmen, Taiwan](http://csie.nqu.edu.tw/smallko/sdn/sdn.htm)
+* [Dr. Chih-Heng Ke  Department of Computer Science and Information Engineering, National Quemoy University, Kinmen, Taiwan. http://csie.nqu.edu.tw/smallko/sdn/sdn.htm
+](http://csie.nqu.edu.tw/smallko/sdn/sdn.htm)
 
-http://csie.nqu.edu.tw/smallko/sdn/sdn.htm
 
 
 ####Citing Mininet-WiFi:
