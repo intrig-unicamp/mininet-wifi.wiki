@@ -11,7 +11,7 @@ Please use:
 doi: 10.1109/CNSM.2015.7367387 
 URL: http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7367387&isnumber=7367318
 
-[http://www.bibsonomy.org/bib/bibtex/2b4f6ac6538a6228f2eb78e24db7cdc2c/chesteve]([.bib])
+[[ .bib ]](http://www.bibsonomy.org/bib/bibtex/2b4f6ac6538a6228f2eb78e24db7cdc2c/chesteve)
 
 @INPROCEEDINGS{7367387, 
 author={R. R. Fontes and S. Afzal and S. H. B. Brito and M. A. S. Santos and C. E. Rothenberg}, 
