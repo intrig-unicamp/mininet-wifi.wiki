@@ -3,16 +3,17 @@ Mininet-WiFi is a fork of Mininet extended to support WiFi by adding virtulalize
 ![Scheme](http://ramonfontes.com/mininetwifi/scheme.png)  
 **Figure 1.** Mininet-WiFi's Scheme.   
 
-## Structure  
-mininet/**wifi.py** - general information related to mininet-wifi implementation      
+## Structure   
 mininet/**wifiAccessPoint.py** - all information related to AP  
+mininet/**wifiAssociation.py** - association Parameters  
 mininet/**wifiAssociationControl.py** - Association Control techniques  
 mininet/**wifiChannel.py** - link details (including interference)    
 mininet/**wifiDevices.py** - configuration of real devices     
-wifiEmulationEnvironment  
 mininet/**wifiMeshRouting.py** - wireless mesh routing  
+mininet/**wifiMobility.py** - mobility parameters  
 mininet/**wifiMobilityModels.py** - mobility models  
-wifiParameters  
+mininet/**wifiModule.py** - module parameters  
+mininet/**wifiParameters** - wifi parameteres   
 mininet/**wifiPlot.py** - how to plot graphs  
 mininet/**wifiPropagationModels.py** - propagation models  
 mininet/**vanet.py** - VANET networks  
