@@ -98,8 +98,8 @@ At this moment users attending the conference will be invited to connect their m
 ##### Note: We noticed that for some reason the AP stops working after few minutes from the moment that a mobile device is connected to the AP attached to the VM. So, we update the code in order to allow you reproduce this case using the host instead of VM.  
 
 ####Requirements to reproduce:  
-1. You have to use a Virtual Machine - one interface mode nat enabled. (no need anymore)   
-1. USB WiFi dongle - attached to the Virtual Machine (only to the host in the current code)  
+1. You have to use a Virtual Machine (no need anymore) - one interface mode nat enabled.    
+1. USB WiFi dongle - attached to the Virtual Machine (attached to the host in the current code)  
 1. Floodlight OpenFlow controller - latest version   
 1. ofsoftswitch13 - https://github.com/CPqD/ofsoftswitch13  
 1. Speedtest-cli  
