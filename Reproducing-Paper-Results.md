@@ -93,7 +93,7 @@ At this moment users attending the conference will be invited to connect their m
 
 ***
 
-### Paper - (In Progress)  
+### Paper - (In Progress) [Video](https://www.youtube.com/watch?v=AbXLkUBLuDI)  
 
 ##### Note: We noticed that for some reason the AP stops working after few minutes from the moment that a mobile device is connected to the AP attached to the VM. So, we update the code in order to allow you reproduce this case using the host instead of VM.  
 
