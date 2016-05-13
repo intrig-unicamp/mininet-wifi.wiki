@@ -13,7 +13,7 @@ mininet/**wifiMeshRouting.py** - wireless mesh routing
 mininet/**wifiMobility.py** - mobility parameters  
 mininet/**wifiMobilityModels.py** - mobility models  
 mininet/**wifiModule.py** - module parameters  
-mininet/**wifiParameters** - wifi parameteres   
+mininet/**wifiParameters.py** - wifi parameteres   
 mininet/**wifiPlot.py** - how to plot graphs  
 mininet/**wifiPropagationModels.py** - propagation models  
 mininet/**vanet.py** - VANET networks  
