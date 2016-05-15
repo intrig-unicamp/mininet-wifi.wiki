@@ -23,9 +23,9 @@ mininet-wifi>`info sta1`
 ####Others useful commands:  
 mininet-wifi>`py ap1.nAssociatedStations`  #to get the number of stations associated to AP1    
 mininet-wifi>`py sta1.associatedAp`   #to get the AP that a specific station is associated    
-mininet-wifi>`py sta1.frequency`   #to get the frequency   
-mininet-wifi>`py sta1.txpower`   #to get the Tx Power  
-mininet-wifi>`py sta1.rssi`   #to get the rssi   
+mininet-wifi>`py sta1.params['frequency']`   #to get the frequency   
+mininet-wifi>`py sta1.params['txpower']`   #to get the Tx Power  
+mininet-wifi>`py sta1.params['rssi']`   #to get the rssi   
 mininet-wifi>`py sta1.ssid`   #to get the ssid  
 mininet-wifi>`py sta1.inRangeAPs`  #to get the APs in range       
 mininet-wifi>`py sta1.moveAssociationTo('sta1-wlan0', 'ap1')` #for changing the associated AP  
