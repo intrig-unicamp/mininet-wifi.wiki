@@ -108,7 +108,7 @@ At this moment users attending the conference will be invited to connect their m
 ####Important (changes in the code):  
 * You have to set the wlan interface created by your USB WiFi dongle:  
 e.g. phyap1 = net.addPhysicalBaseStation( 'phyap1', ssid= 'ap-ssid1', mode= 'g', channel= '6', position='170,185,0', wlan='**wlan1**' )  
-* You have to set the existing wlan interface of your VM:  
+* You have to set the wlan that is connected to the Internet:  
 e.g. net.addOfDataPath('ap3', '**wlan0**')  
 
 ![](https://github.com/ramonfontes/miscellaneous/blob/master/paper1/image.png)
