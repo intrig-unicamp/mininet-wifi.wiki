@@ -57,7 +57,7 @@ mininet-wifi>`sta1 ping sta2`
 mininet-wifi>`py sta1.moveStationTo('70,40,0')`  
 mininet-wifi>`sta1 iwconfig`  
 mininet-wifi>`sta1 ping sta2`  
-mininet-wifi>`py sta1.setRange(50)`  
+mininet-wifi>`py ap1.setRange(60)`  
 mininet-wifi>`sta1 iwconfig`  
 mininet-wifi>`sta1 ping sta2`  
 
