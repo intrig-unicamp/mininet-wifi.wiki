@@ -20,7 +20,7 @@ Type mininet-wifi>`position sta1` to see the current position of sta1. You can a
 ###Verifying wifi properties (only for mobility scenarios):  
 mininet-wifi>`info sta1`  
 
-####Others useful commands:  
+####Other useful commands:  
 mininet-wifi>`py ap1.nAssociatedStations`  #to get the number of stations associated to AP1    
 mininet-wifi>`py sta1.associatedAp`   #to get the AP that a specific station is associated    
 mininet-wifi>`py sta1.params['frequency']`   #to get the frequency   
