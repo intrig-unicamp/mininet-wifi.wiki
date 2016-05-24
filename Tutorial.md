@@ -559,23 +559,11 @@ The *position* CLI command outputs the location of a node in virtual space as me
 
 Suppose we want to know the position of the access point *ap1* in the network scenario's virtual space. We may use the *position* CLI command to view a node's position:
 
-    mininet-wifi> position ap1
-    ----------------
-    Position of ap1
-    ----------------
-    Position X: 10.00
-    Position Y: 30.00
-    Position Z: 0.00
+    mininet-wifi> py ap1.params['position']
 
 We may also check the position of the station *sta2*:
 
-    mininet-wifi> position sta2
-    ----------------
-    Position of sta2
-    ----------------
-    Position X: 50.00
-    Position Y: 20.00
-    Position Z: 0.00
+    mininet-wifi> py sta.params['position']
 
 ###### Mininet-WiFi CLI: Distance ######
 
