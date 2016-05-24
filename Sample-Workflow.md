@@ -3,7 +3,7 @@ You can create a simple network (2 STAs and 1 AP) with this command:
 `sudo mn --wifi --ssid=new_ssid --mode=g --channel=1`  
 
 `sudo mn --wifi` is mandatory and the other parameters are optional.  
-You can also use just `mn` if you want to work with Mininet and not Mininet-WiFi.
+You can also use just `mn` if you want to work only with Mininet instead of Mininet-WiFi.
 
 ###Changing Topology Size and Type:  
 The default topology is a single Access Point connected to two Stations. You could change this to a different topo with --topo and pass parameters for that topology’s creation. For example, to verify all-pairs ping connectivity with one Access Point and five Stations:  
