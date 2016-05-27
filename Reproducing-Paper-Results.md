@@ -51,7 +51,7 @@ mininet-wifi>`sh ovs-ofctl dump-flows ap1`
 mininet-wifi>`sta1 ping h3`  
 
 #### Case 3 - Handover    
-`sudo python demo/sbrcHandover.py`  
+`sudo python examples/handover.py`  
 mininet-wifi>`sta1 iwconfig`  
 mininet-wifi>`sta1 ping sta2`  
 mininet-wifi>`sta1 iwconfig`  
