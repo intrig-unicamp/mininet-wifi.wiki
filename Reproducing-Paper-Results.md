@@ -28,17 +28,17 @@
 
 ### DEMO - Mininet-WiFi: Emulação de Redes Sem Fio Definidas por Software com suporte a Mobilidade  
 #### Case 1 - Simple test  
-`sudo mn --wifi`  
-mininet-wifi>`sta1 ping sta2`  
-mininet-wifi>`sta1 iwconfig`  
-mininet-wifi>`sta2 iwconfig`  
+     sudo mn --wifi  
+     mininet-wifi>sta1 ping sta2  
+     mininet-wifi>sta1 iwconfig  
+     mininet-wifi>sta2 iwconfig  
 
 #### Case 2 (1/2) - Communication among stations and hosts/Verifying flow table  
-`sudo python examples/wifiStationsAndHosts.py`  
-mininet-wifi>`nodes`  
-mininet-wifi>`sh ovs-ofctl dump-flows ap1`  
-mininet-wifi>`sta1 ping h3`  
-mininet-wifi>`sh ovs-ofctl dump-flows ap1`  
+     sudo python examples/wifiStationsAndHosts.py  
+     mininet-wifi>nodes  
+     mininet-wifi>sh ovs-ofctl dump-flows ap1  
+     mininet-wifi>sta1 ping h3  
+     mininet-wifi>sh ovs-ofctl dump-flows ap1  
 
 #### Case 2 (2/2) - Changing the controller (from reference to external controller)  
 **Open the code _examples/wifiStationsAndHosts.py_ and make the following changes:**  
@@ -47,28 +47,29 @@ mininet-wifi>`sh ovs-ofctl dump-flows ap1`
 * c0 = net.addController('c0', controller=**Controller**, ip='127.0.0.1' )  
    c0 = net.addController('c0', controller=**RemoteController**, ip='127.0.0.1' )  
 
-`sudo python examples/wifiStationsAndHosts.py`  
-mininet-wifi>`sta1 ping h3`  
+     sudo python examples/wifiStationsAndHosts.py  
+     mininet-wifi>sta1 ping h3  
 
 #### Case 3 - Handover    
-`sudo python examples/handover.py`  
-mininet-wifi>`sta1 iwconfig`  
-mininet-wifi>`sta1 ping sta2`  
-mininet-wifi>`sta1 iwconfig`  
+     sudo python examples/handover.py  
+     mininet-wifi>sta1 iwconfig  
+     mininet-wifi>sta1 ping sta2  
+     mininet-wifi>sta1 iwconfig  
 
 #### Case 4 - Changes at runtime    
-`sudo python examples/wifiPosition.py`  
-mininet-wifi>`sta1 iwconfig`  
-mininet-wifi>`sta1 ping sta2`  
-mininet-wifi>`py sta1.moveStationTo('70,40,0')`  
-mininet-wifi>`sta1 iwconfig`  
-mininet-wifi>`sta1 ping sta2`  
-mininet-wifi>`py ap1.setRange(60)`  
-mininet-wifi>`sta1 iwconfig`  
-mininet-wifi>`sta1 ping sta2`  
+     sudo python examples/wifiPosition.py  
+     mininet-wifi>sta1 iwconfig   
+     mininet-wifi>sta1 ping sta2  
+     mininet-wifi>py sta1.moveStationTo('70,40,0')  
+     mininet-wifi>sta1 iwconfig  
+     mininet-wifi>sta1 ping sta2  
+     mininet-wifi>py ap1.setRange(60)  
+     mininet-wifi>sta1 iwconfig  
+     mininet-wifi>sta1 ping sta2  
 
 #### Case 5 - Bridging physical and virtual emulated environments   
-`sudo python demos/sbrc.py`  
+     sudo systemctl stop network-manager
+     sudo python demos/sbrc.py  
 At this moment users attending the conference will be invited to connect their mobile devices into the physical/emulated environment.  
 
 ***
@@ -81,15 +82,15 @@ At this moment users attending the conference will be invited to connect their m
 `./pox.py forwarding.l2_learning openflow.spanning_tree --hold-down log.level --DEBUG samples.pretty_log   openflow.discovery host_tracker info.packet_dump`   
 
 ##### Starting the environment:  
-1.`sudo python demos/mptcp.py`   
-2. mininet-wifi> `xterm sta1 h10`  
-3. mininet-wifi> `sta1 ifstat`  
+     sudo python demos/mptcp.py   
+     mininet-wifi>xterm sta1 h10  
+     mininet-wifi>sta1 ifstat  
 
 ##### In h10 terminal:   
-4. `iperf -s`  
+     iperf -s  
 
 ##### In sta1 terminal:   
-5. `iperf -c 192.168.1.254`    
+     iperf -c 192.168.1.254    
 
 ##### Topology:   
 ![topology](http://www.ramonfontes.com/mininetwifi/topology_mptcp.png)
