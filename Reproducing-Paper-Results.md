@@ -76,6 +76,9 @@ In this case you will see a picture like below:
 
 #### Case 5 - Bridging physical and virtual emulated environments   
      sudo systemctl stop network-manager
+     Open demos/sbrc.py and change:
+     from: phyap1 = net.addPhysicalBaseStation( 'phyap1', ssid= 'SBRC16-MininetWiFi', mode= 'g', channel= '1', position='50,115,0', wlan='wlan11' )  
+     to: wlan11 to your usb wlan interface.  
      sudo python demos/sbrc.py  
 At this moment users attending the conference will be invited to connect their mobile devices into the physical/emulated environment.  
 
