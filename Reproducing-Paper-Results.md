@@ -58,7 +58,7 @@
      mininet-wifi>sta1 iwconfig  
 
 In this case you will see a picture like below:  
-!()[https://github.com/ramonfontes/miscellaneous/blob/master/SBRC%202016/case3.png]
+![](https://github.com/ramonfontes/miscellaneous/blob/master/SBRC%202016/case3.png)
 
 #### Case 4 - Changes at runtime    
      sudo python examples/wifiPosition.py  
@@ -71,10 +71,16 @@ In this case you will see a picture like below:
      mininet-wifi>sta1 iwconfig  
      mininet-wifi>sta1 ping sta2  
 
+In this case you will see a picture like below:  
+![](https://github.com/ramonfontes/miscellaneous/blob/master/SBRC%202016/case4.png)
+
 #### Case 5 - Bridging physical and virtual emulated environments   
      sudo systemctl stop network-manager
      sudo python demos/sbrc.py  
 At this moment users attending the conference will be invited to connect their mobile devices into the physical/emulated environment.  
+
+In this case you will see a picture like below:  
+![](https://github.com/ramonfontes/miscellaneous/blob/master/SBRC%202016/case5.png)
 
 ***
 
