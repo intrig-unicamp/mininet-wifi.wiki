@@ -57,6 +57,9 @@
      mininet-wifi>sta1 ping sta2  
      mininet-wifi>sta1 iwconfig  
 
+In this case you will see a picture like below:  
+!()[https://github.com/ramonfontes/miscellaneous/blob/master/SBRC%202016/case3.png]
+
 #### Case 4 - Changes at runtime    
      sudo python examples/wifiPosition.py  
      mininet-wifi>sta1 iwconfig   
