@@ -49,12 +49,12 @@
      to: c0 = net.addController('c0', controller=RemoteController, ip='127.0.0.1' )  
 
      sudo python examples/wifiStationsAndHosts.py  
-     mininet-wifi>sta1 ping h3  
+     mininet-wifi>sta1 ping h3  #Why there is no communication?  
 
 #### Case 3 - Handover    
      sudo python examples/handover.py  
      mininet-wifi>sta1 iwconfig  
-     mininet-wifi>sta1 ping sta2  
+     mininet-wifi>sta1 ping sta2  #here I suggest you wait sta1 reaches ap2 before going to the next step
      mininet-wifi>sta1 iwconfig  
 
 In this case you will see a picture like below:  
