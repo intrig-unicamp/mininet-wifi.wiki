@@ -12,5 +12,4 @@
 
 ***
 * [[Credits | https://github.com/intrig-unicamp/mininet-wifi/wiki/Credits]]
-* [[Team | https://github.com/intrig-unicamp/mininet-wifi/wiki/Team]]
 * [[News | https://github.com/intrig-unicamp/mininet-wifi/wiki/News]]
