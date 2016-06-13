@@ -1,5 +1,4 @@
 * [[Home | https://github.com/intrig-unicamp/mininet-wifi/wiki]]
-* [[Tutorial | https://github.com/intrig-unicamp/mininet-wifi/wiki/Tutorial]]
 
 ***
 * [[Demos | https://github.com/intrig-unicamp/mininet-wifi/wiki/Demos]]
