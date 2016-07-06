@@ -17,11 +17,14 @@ Download VM (ova) from http://sdnhub.org/tutorials/sdn-tutorial-vm/
     * E: Unable to locate package openvswitch-testcontroller 
       Failed - skipping openvswitch-testcontroller
 
+4. Need to know the version of Ubuntu being used: 
+    * )$ lsb_release -a
 
-    
+    `No LSB modules are available.`
+    `Distributor ID:	Ubuntu`
+    `Description:	Ubuntu 14.04.4 LTS`
+    `Release:	14.04`
+    `Codename:	trusty`
 
-  
 
-    
 
-2. 
