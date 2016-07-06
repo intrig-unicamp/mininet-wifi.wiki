@@ -5,7 +5,7 @@ Download VM (ova) from http://sdnhub.org/tutorials/sdn-tutorial-vm/
 ####Issues: 
 
 1. Interrupted dpkg:
-    *E: dpkg was interrupted, you must manually run 'sudo dpkg --configure -a' to correct the problem.
+    * E: dpkg was interrupted, you must manually run 'sudo dpkg --configure -a' to correct the problem.
 
 2. Multiple Directories get flagged for fatal error: 
     *Installing Mininet-WiFi requires that several directories be removed as the setup script will fail and cancel if these directories are detected and already contain contents.
