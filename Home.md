@@ -1,7 +1,5 @@
 ##Welcome to the Mininet-WiFi Wiki
 
-You can create or edit any wiki page if you have a GitHub account. We encourage everyone to fix errors and to add valuable documentation, FAQ entries, and other content.
-
 
 ![](https://github.com/ramonfontes/miscellaneous/blob/master/mininet-wifi/mininet-wifi-logo.png)
 
@@ -26,8 +24,12 @@ step 4: $ sudo util/install.sh -Wnfv
 * [[Publications & Users | https://github.com/intrig-unicamp/mininet-wifi/wiki/Publications,-Citations-&-Users]]
 * [[Reproducing Papers | https://github.com/intrig-unicamp/mininet-wifi/wiki/Reproducing-Paper-Results]]
 
-##Note
-Mininet-WiFi should work fine in any Ubuntu distribution from 14.04, but in some cases (only if you have problems when start it) you have to stop NetworkManager with `stop network-manager` (you can also use `sudo systemctl stop network-manager` or `sudo service network-manager stop`).    
+##Note on Ubuntu OS and NetworkManager 
+Mininet-WiFi should work fine in any Ubuntu distribution from 14.04, but in some cases (only if you have problems when starting it) you have to stop NetworkManager with `stop network-manager` (you can also use `sudo systemctl stop network-manager` or `sudo service network-manager stop`).    
+
+##Contributions
+You can create or edit any wiki page if you have a GitHub account. We encourage everyone to fix errors and to add valuable documentation, FAQ entries, and other content. 
+We welcome code and issue contributions via Github!
 
 ###Team
 Ramon dos Reis Fontes (ramonrf@dca.fee.unicamp.br)  
