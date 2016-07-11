@@ -9,7 +9,7 @@ You can create or edit any wiki page if you have a GitHub account. We encourage 
 Mininet-WiFi is a fork of Mininet (http://mininet.org/) which allows the using of both WiFi Stations and Access Points. Mininet-WiFi only add wifi features and you can work with it like you were working with Mininet.          
 
 ###User Manual  
-[Access the User Manual](https://github.com/ramonfontes/miscellaneous/tree/master/mininet-wifi/manual)  
+[View the User Manual](https://www.overleaf.com/read/btnsqcbfmdsf)  
 
 ###Mailing List  
 [https://groups.google.com/forum/#!forum/mininet-wifi-discuss](https://groups.google.com/forum/#!forum/mininet-wifi-discuss)  
