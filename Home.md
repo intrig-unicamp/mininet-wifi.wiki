@@ -7,7 +7,7 @@
 Mininet-WiFi is a fork of Mininet (http://mininet.org/) which allows the using of both WiFi Stations and Access Points. Mininet-WiFi only add wifi features and you can work with it like you were working with Mininet.          
 
 ###User Manual  
-[View the User Manual (pdf)](https://www.overleaf.com/docs/5527627fbdgjd/pdf.pdf) | [[.tex]](https://www.overleaf.com/read/btnsqcbfmdsf)  
+[View the User Manual (pdf)](https://www.overleaf.com/docs/5527627fbdgjd/pdf.pdf) | ([.tex](https://www.overleaf.com/read/btnsqcbfmdsf))  
 
 ###Mailing List  
 [https://groups.google.com/forum/#!forum/mininet-wifi-discuss](https://groups.google.com/forum/#!forum/mininet-wifi-discuss)  
