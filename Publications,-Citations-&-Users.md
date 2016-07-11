@@ -1,16 +1,36 @@
 ##Publications
 
-**This paper explains the basic Mininet-WiFi design and useful Case Studies.**
-* Fontes, R. R., Afzal, S., Brito, S. H. B., Santos, M., Rothenberg, C. E. “_Mininet-WiFi: Emulating Software-Defined Wireless Networks_“. In 2nd International Workshop on Management of SDN and NFV Systems 2015. Barcelona, Spain, Nov 2015. [ [[ PDF | https://dl.dropboxusercontent.com/u/15183439/pubs/mansdn-cnsm15-mininet-wifi-ramon.pdf ]] ]   [ [[ Talk | https://dl.dropboxusercontent.com/u/15183439/PPTs/SBRC%202016%20-%20Mininet-WiFi%20-%20Presentation.pdf]] ]   [ [[ BibTex | http://www.bibsonomy.org/bib/bibtex/2b4f6ac6538a6228f2eb78e24db7cdc2c/chesteve ]] ]  
+**This is the main paper explaining the basic Mininet-WiFi design and useful case studies.**
+* Fontes, R. R., Afzal, S., Brito, S. H. B., Santos, M., Rothenberg, C. E. “_Mininet-WiFi: Emulating Software-Defined Wireless Networks_“. In 2nd International Workshop on Management of SDN and NFV Systems 2015. Barcelona, Spain, Nov 2015. (best paper award) [ [[ PDF | https://dl.dropboxusercontent.com/u/15183439/pubs/mansdn-cnsm15-mininet-wifi-ramon.pdf ]] ]   [ [[ Talk | https://dl.dropboxusercontent.com/u/15183439/PPTs/SBRC%202016%20-%20Mininet-WiFi%20-%20Presentation.pdf]] ]   [ [[ BibTex | http://www.bibsonomy.org/bib/bibtex/2b4f6ac6538a6228f2eb78e24db7cdc2c/chesteve ]] ]  
 
 
-**This paper presents a demo use case in a mobile video streaming scenario to showcase the ability of Mininet-WiFi to emulate the wireless channel in terms of bandwidth, packet loss, and delay variations as a function of the distance between the communicating parties.**
+**This invited paper presents a demo use case in a mobile video streaming scenario to showcase the ability of Mininet-WiFi to emulate the wireless channel in terms of bandwidth, packet loss, and delay variations as a function of the distance between the communicating parties.**
 * Fontes, R. R., Rothenberg, C. E. Towards an Emulator for Software-Defined Wireless Networks. In: SwitchOn 2015, São Paulo – SP – Brazil. [ [[Proceedings | http://switchon.ampath.net/wp-content/uploads/2015/08/switchon-proceedings_s.pdf]] ] [ [[Presentation | http://www.ramonfontes.com/mininetwifi/presentationSwitchOn.pdf]] ]  
 
-**DEMO** 
-* Ramon Fontes and Christian Esteve Rothenberg. _Mininet-WiFi: Emulação de Redes Sem Fio Definidas por Software com suporte a Mobilidade_. In Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos (SBRC 2016) - Salão de Ferramentas, 2016, Salvador - BA - Brazil.   [ [[Paper | https://dl.dropboxusercontent.com/u/15183439/pubs/2016-SBRC-Ferramentas-Mininet-WiFi.pdf]] ] [ [[Talk | http://#]] ]  
+**First DEMO Paper (PT)** 
+* Ramon Fontes and Christian Esteve Rothenberg. _Mininet-WiFi: Emulação de Redes Sem Fio Definidas por Software com suporte a Mobilidade_. In Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos (SBRC 2016) - Salão de Ferramentas, 2016, Salvador - BA - Brazil.   [ [[Paper | https://dl.dropboxusercontent.com/u/15183439/pubs/2016-SBRC-Ferramentas-Mininet-WiFi.pdf]] ] [ [[Talk | https://dl.dropboxusercontent.com/u/15183439/PPTs/SBRC%202016%20-%20Mininet-WiFi%20-%20Presentation.pdf]] ]  
 
+**SIGCOMM 2016 DEMO Paper** 
+
+* Ramon Fontes and Christian Esteve Rothenberg. _Mininet-WiFi: A Platform for Hybrid Physical-Virtual Software-Defined Wireless Networking Research_. In ACM SIGCOMM 2016 Poster & Demo Session, Aug 2016.  [ [[Paper | https://dl.dropboxusercontent.com/u/15183439/pubs/2016-SIGCOMM-Demo-Mininet-WiFi.pdf]] ] [ [[Video| https://www.youtube.com/watch?v=AbXLkUBLuDI]] ]  
 
 ##Citations and Users
 
-* Please use this [ [[ bibtex | http://www.bibsonomy.org/bib/bibtex/2b4f6ac6538a6228f2eb78e24db7cdc2c/chesteve ]] ]  when citing Mininet-WiFi
+* Please use this [ [[ .bib| http://www.bibsonomy.org/bib/bibtex/2b4f6ac6538a6228f2eb78e24db7cdc2c/chesteve ]] ]  when citing Mininet-WiFi: 
+
+@INPROCEEDINGS{7367387, author={R. R. Fontes and S. Afzal and S. H. B. Brito and M. A. S. Santos and C. E. Rothenberg}, booktitle={Network and Service Management (CNSM), 2015 11th International Conference on}, title={Mininet-WiFi: Emulating software-defined wireless networks}, year={2015}, pages={384-389}, keywords={software defined networking;virtualisation;wireless LAN;IEEE 802.11;Mininet-WiFi;network virtualization;software defined network;software-defined wireless network emulation;wireless OpenFlow-SDN scenarios;Emulation;IEEE 802.11 Standard;\\Linux;Protocols;Topology;Wireless networks;Emulation;OpenFlow;SDN;Wireless networks}, doi={10\\.1109/CNSM.2015.7367387}, month={Nov},}
+
+
+###Research papers using Mininet-WiFi
+
+* Felipe S. Dantas Silva, Augusto Neto, Douglas Maciel, José Castillo-Lema, Flávio Silva, Pedro Frosi and Eduardo Cerqueira. An Innovative Software-Defined WiNeMO Architecture for Advanced QoS-Guaranteed Mobile Service Transport. Journal - Computer Networks, 2016. ISSN: 1389-1286, DOI: http://dx.doi.org/10.1016/j.comnet.2016.04.019.
+
+* Luciano Jerez Chaves, Islene Calciolari Garcia and Edmundo Roberto Mauro Madeira. OFSwitch13: Enhancing ns-3 with OpenFlow 1.3 Support. Proceeding WNS3 '16 Proceedings of the Workshop on ns-3 Pages 33-40 ACM New York, NY, USA ©2016 table of contents ISBN: 978-1-4503-4216-2 doi>10.1145/2915371.2915381.	
+ 
+
+###Users
+Who uses our tool? Please, let us know:
+*  Dr. Chih-Heng Ke Department of Computer Science and Information Engineering, National Quemoy University, Kinmen, Taiwan. http://csie.nqu.edu.tw/smallko/sdn/sdn.htm
+* Brian Linkletter: http://www.brianlinkletter.com/mininet-wifi-software-defined-network-emulator-supports-wifi-networks/
+* Code Project: http://www.codeproject.com/Tips/1064353/Using-Mininet-wifi-to-Simulate-Software-Defined-Wi
+
