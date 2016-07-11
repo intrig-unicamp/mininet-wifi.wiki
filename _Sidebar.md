@@ -7,5 +7,5 @@
 * [[Reproducing Papers | https://github.com/intrig-unicamp/mininet-wifi/wiki/Reproducing-Paper-Results]]
 
 ***
+* [[News & Release Notes | https://github.com/intrig-unicamp/mininet-wifi/wiki/News]]
 * [[Credits | https://github.com/intrig-unicamp/mininet-wifi/wiki/Credits]]
-* [[News | https://github.com/intrig-unicamp/mininet-wifi/wiki/News]]
