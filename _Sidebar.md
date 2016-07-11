@@ -3,7 +3,7 @@
 ***
 * [[Demos | https://github.com/intrig-unicamp/mininet-wifi/wiki/Demos]]
 * [[Download | http://intrig.dca.fee.unicamp.br/index.php/projects/projects.html]]
-* [[Publications | https://github.com/intrig-unicamp/mininet-wifi/wiki/Publications]]
+* [[Publications and Users | https://github.com/intrig-unicamp/mininet-wifi/wiki/Publications,-Citations-&-Users]]
 * [[Reproducing Paper | https://github.com/intrig-unicamp/mininet-wifi/wiki/Reproducing-Paper-Results]]
 
 ***
