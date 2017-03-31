@@ -14,7 +14,7 @@
 
 * Ramon Fontes and Christian Esteve Rothenberg. _Mininet-WiFi: A Platform for Hybrid Physical-Virtual Software-Defined Wireless Networking Research_. In ACM SIGCOMM 2016 Poster & Demo Session, Aug 2016.  [ [[Paper | https://dl.dropboxusercontent.com/u/15183439/pubs/2016-SIGCOMM-Demo-Mininet-WiFi.pdf]] ] [ [[Video| https://www.youtube.com/watch?v=AbXLkUBLuDI]] ]  
 
-##Citations and Users
+## Citations and Users
 
 * Please use this [ [[ .bib| http://www.bibsonomy.org/bib/bibtex/2b4f6ac6538a6228f2eb78e24db7cdc2c/chesteve ]] ]  when citing Mininet-WiFi: 
 
