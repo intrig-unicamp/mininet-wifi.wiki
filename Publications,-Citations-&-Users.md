@@ -14,6 +14,21 @@
 
 * Ramon Fontes and Christian Esteve Rothenberg. _Mininet-WiFi: A Platform for Hybrid Physical-Virtual Software-Defined Wireless Networking Research_. In ACM SIGCOMM 2016 Poster & Demo Session, Aug 2016.  [ [[Paper | https://dl.dropboxusercontent.com/u/15183439/pubs/2016-SIGCOMM-Demo-Mininet-WiFi.pdf]] ] [ [[Video| https://www.youtube.com/watch?v=AbXLkUBLuDI]] ]  
 
+**Journal - Institute of Electrical and Electronics Engineers - IEEE 2017**
+* In this paper, we enumerate the potentials of software-defined vehicular networks, analyse the need
+of rethinking the traditional SDN approach from theoretical and practical standpoints when applied
+in this application context, and present an emulation approach based on the proposed node car
+architecture in Mininet- WiFi to showcase the applicability and some expected benefits of SDN in a
+selected use case scenario.  
+Ramon dos Reis Fontes and Claudia Campolo and Christian E. Rothenberg and Antonella Molinaro.
+From Theory to Experimental Evaluation: Resource Management in Software-Defined Vehicular
+Networks (IEEE Access 2017), DOI: 10.1109/access.2017.2671030.
+
+**Journal - The Computer Journal 2017**  
+* Ramon dos Reis Fontes and Mohamed Mahfoudi and Walid Dabbous and Thierry Turletti and Chris-
+tian Rothenberg. How Far Can We Go? Towards Realistic Software-Defined Wireless Networking
+Experiments, Oxford University Press (OUP), DOI: 10.1093/comjnl/bxx023.
+
 ## Citations and Users
 
 * Please use this [ [[ .bib| http://www.bibsonomy.org/bib/bibtex/2b4f6ac6538a6228f2eb78e24db7cdc2c/chesteve ]] ]  when citing Mininet-WiFi: 
@@ -25,10 +40,6 @@
 
 * [Google Scholar Citations of Mininet-WiFi](https://scholar.google.com.br/scholar?oi=bibs&hl=en&cites=4318386567403977397&as_sdt=5)
 
-* Felipe S. Dantas Silva, Augusto Neto, Douglas Maciel, José Castillo-Lema, Flávio Silva, Pedro Frosi and Eduardo Cerqueira. An Innovative Software-Defined WiNeMO Architecture for Advanced QoS-Guaranteed Mobile Service Transport. Journal - Computer Networks, 2016. ISSN: 1389-1286, DOI: http://dx.doi.org/10.1016/j.comnet.2016.04.019.
-
-* Luciano Jerez Chaves, Islene Calciolari Garcia and Edmundo Roberto Mauro Madeira. OFSwitch13: Enhancing ns-3 with OpenFlow 1.3 Support. Proceeding WNS3 '16 Proceedings of the Workshop on ns-3 Pages 33-40 ACM New York, NY, USA ©2016 table of contents ISBN: 978-1-4503-4216-2 doi>10.1145/2915371.2915381.	
- 
 
 ### Users
 Who uses our tool? Please, let us know:
