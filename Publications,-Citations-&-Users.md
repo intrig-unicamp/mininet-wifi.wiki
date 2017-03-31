@@ -12,7 +12,7 @@
 
 **SIGCOMM 2016 DEMO Paper** 
 
-* Ramon Fontes and Christian Esteve Rothenberg. _Mininet-WiFi: A Platform for Hybrid Physical-Virtual Software-Defined Wireless Networking Research_. In ACM SIGCOMM 2016 Poster & Demo Session, Aug 2016.  [ [[Paper | https://dl.dropboxusercontent.com/u/15183439/pubs/2016-SIGCOMM-Demo-Mininet-WiFi.pdf]] ] [ [[Video| https://www.youtube.com/watch?v=AbXLkUBLuDI]] ]  
+* Ramon Fontes and Christian Esteve Rothenberg. _Mininet-WiFi: A Platform for Hybrid Physical-Virtual Software-Defined Wireless Networking Research_. In ACM SIGCOMM 2016 Poster & Demo Session, Aug 2016.  [ [[Paper | http://dl.acm.org/citation.cfm?id=2959070&dl=ACM&coll=DL&CFID=900469786&CFTOKEN=88496348]] ] [ [[Video| https://www.youtube.com/watch?v=AbXLkUBLuDI]] ]  
 
 **Journal - Institute of Electrical and Electronics Engineers - IEEE 2017**
 * In this paper, we enumerate the potentials of software-defined vehicular networks, analyse the need
@@ -21,13 +21,13 @@ in this application context, and present an emulation approach based on the prop
 architecture in Mininet- WiFi to showcase the applicability and some expected benefits of SDN in a
 selected use case scenario.  
 Ramon dos Reis Fontes and Claudia Campolo and Christian E. Rothenberg and Antonella Molinaro.
-From Theory to Experimental Evaluation: Resource Management in Software-Defined Vehicular
-Networks (IEEE Access 2017), DOI: 10.1109/access.2017.2671030.
+_From Theory to Experimental Evaluation: Resource Management in Software-Defined Vehicular
+Networks_ (IEEE Access 2017), DOI: 10.1109/access.2017.2671030. [ [[Paper | http://ieeexplore.ieee.org/document/7859348/]] ] [ [[Video| https://www.youtube.com/watch?v=kO3O9EwrP_s]] ]   
 
 **Journal - The Computer Journal 2017**  
 * Ramon dos Reis Fontes and Mohamed Mahfoudi and Walid Dabbous and Thierry Turletti and Chris-
-tian Rothenberg. How Far Can We Go? Towards Realistic Software-Defined Wireless Networking
-Experiments, Oxford University Press (OUP), DOI: 10.1093/comjnl/bxx023.
+tian Rothenberg. _How Far Can We Go? Towards Realistic Software-Defined Wireless Networking
+Experiments_, Oxford University Press (OUP), DOI: 10.1093/comjnl/bxx023. [ [[Paper | https://academic.oup.com/comjnl/article-abstract/doi/10.1093/comjnl/bxx023/3093135/How-Far-Can-We-Go-Towards-Realistic-Software?redirectedFrom=fulltext]] ]  
 
 ## Citations and Users
 
