@@ -1,4 +1,4 @@
-##Publications
+## Publications
 
 **This is the main paper explaining the basic Mininet-WiFi design and useful case studies.**
 * Fontes, R. R., Afzal, S., Brito, S. H. B., Santos, M., Rothenberg, C. E. “_Mininet-WiFi: Emulating Software-Defined Wireless Networks_“. In 2nd International Workshop on Management of SDN and NFV Systems 2015. Barcelona, Spain, Nov 2015. (best paper award) [ [[ PDF | https://dl.dropboxusercontent.com/u/15183439/pubs/mansdn-cnsm15-mininet-wifi-ramon.pdf ]] ]   [ [[ Talk | https://dl.dropboxusercontent.com/u/15183439/PPTs/SBRC%202016%20-%20Mininet-WiFi%20-%20Presentation.pdf]] ]   [ [[ BibTex | http://www.bibsonomy.org/bib/bibtex/2b4f6ac6538a6228f2eb78e24db7cdc2c/chesteve ]] ]  
@@ -21,7 +21,7 @@
 `@INPROCEEDINGS{7367387, author={R. R. Fontes and S. Afzal and S. H. B. Brito and M. A. S. Santos and C. E. Rothenberg}, booktitle={Network and Service Management (CNSM), 2015 11th International Conference on}, title={Mininet-WiFi: Emulating software-defined wireless networks}, year={2015}, pages={384-389}, keywords={software defined networking;virtualisation;wireless LAN;IEEE 802.11;Mininet-WiFi;network virtualization;software defined network;software-defined wireless network emulation;wireless OpenFlow-SDN scenarios;Emulation;IEEE 802.11 Standard;\\Linux;Protocols;Topology;Wireless networks;Emulation;OpenFlow;SDN;Wireless networks}, doi={10\\.1109/CNSM.2015.7367387}, month={Nov},}`
 
 
-###Research papers citing Mininet-WiFi
+### Research papers citing Mininet-WiFi
 
 * [Google Scholar Citations of Mininet-WiFi](https://scholar.google.com.br/scholar?oi=bibs&hl=en&cites=4318386567403977397&as_sdt=5)
 
@@ -30,7 +30,7 @@
 * Luciano Jerez Chaves, Islene Calciolari Garcia and Edmundo Roberto Mauro Madeira. OFSwitch13: Enhancing ns-3 with OpenFlow 1.3 Support. Proceeding WNS3 '16 Proceedings of the Workshop on ns-3 Pages 33-40 ACM New York, NY, USA ©2016 table of contents ISBN: 978-1-4503-4216-2 doi>10.1145/2915371.2915381.	
  
 
-###Users
+### Users
 Who uses our tool? Please, let us know:
 *  Dr. Chih-Heng Ke Department of Computer Science and Information Engineering, National Quemoy University, Kinmen, Taiwan. http://csie.nqu.edu.tw/smallko/sdn/sdn.htm
 * Brian Linkletter: http://www.brianlinkletter.com/mininet-wifi-software-defined-network-emulator-supports-wifi-networks/
