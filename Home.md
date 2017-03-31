@@ -1,4 +1,4 @@
-##Welcome to the Mininet-WiFi Wiki
+## Welcome to the Mininet-WiFi Wiki
 
 
 ![](https://github.com/ramonfontes/miscellaneous/blob/master/mininet-wifi/mininet-wifi-logo.png)
@@ -9,28 +9,28 @@ Mininet-WiFi is a fork of Mininet (http://mininet.org/) which allows the using o
 ###User Manual  
 [View the User Manual (pdf)](https://www.dropbox.com/s/jgkhsdrz736e4q2/mininet-wifi-draft-manual.pdf?dl=0) | ([.tex](https://www.overleaf.com/read/btnsqcbfmdsf))  
 
-###Mailing List  
+### Mailing List  
 [https://groups.google.com/forum/#!forum/mininet-wifi-discuss](https://groups.google.com/forum/#!forum/mininet-wifi-discuss)  
   
-##Installation  
+## Installation  
 step 1: $ sudo apt-get install git  
 step 2: $ git clone https://github.com/intrig-unicamp/mininet-wifi  
 step 3: $ cd mininet-wifi  
 step 4: $ sudo util/install.sh -Wnfv      
 
 
-##Material  
+## Material  
 * [[Demos & Videos | https://github.com/intrig-unicamp/mininet-wifi/wiki/Demos]]
 * [[Publications & Users | https://github.com/intrig-unicamp/mininet-wifi/wiki/Publications,-Citations-&-Users]]
 * [[Reproducing Papers | https://github.com/intrig-unicamp/mininet-wifi/wiki/Reproducing-Paper-Results]]
 
-##Note on Ubuntu OS and NetworkManager 
+## Note on Ubuntu OS and NetworkManager 
 Mininet-WiFi should work fine in any Ubuntu distribution from 14.04, but in some cases (only if you have problems when starting it) you have to stop NetworkManager with `stop network-manager` (you can also use `sudo systemctl stop network-manager` or `sudo service network-manager stop`).    
 
-##Contributions
+## Contributions
 You can create or edit any wiki page if you have a GitHub account. We encourage everyone to fix errors and to add valuable documentation, FAQ entries, and other content. 
 We welcome code and issue contributions via Github!
 
-###Team
+### Team
 Ramon dos Reis Fontes (ramonrf@dca.fee.unicamp.br)  
-Christian Rodolfo Esteve Rothenberg (chesteve@dca.fee.unicamp.br)  
+Christian Rodolfo Esteve Rothenberg (chesteve@dca.fee.unicamp.br)   
