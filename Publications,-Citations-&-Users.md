@@ -21,7 +21,7 @@ in this application context, and present an emulation approach based on the prop
 architecture in Mininet- WiFi to showcase the applicability and some expected benefits of SDN in a
 selected use case scenario.  
 
-Ramon dos Reis Fontes and Claudia Campolo and Christian E. Rothenberg and Antonella Molinaro.
+* Ramon dos Reis Fontes and Claudia Campolo and Christian E. Rothenberg and Antonella Molinaro.
 _From Theory to Experimental Evaluation: Resource Management in Software-Defined Vehicular
 Networks_ (IEEE Access 2017), DOI: 10.1109/access.2017.2671030. [ [[Paper | http://ieeexplore.ieee.org/document/7859348/]] ] [ [[Video| https://www.youtube.com/watch?v=kO3O9EwrP_s]] ]   
 
