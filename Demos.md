@@ -1,4 +1,7 @@
-## **Tutorials:**  
+## **Tutorials & Lab Exercises:**  
+
+* See Chapters 4 and 5 of the User Manual:  
+https://github.com/ramonfontes/manual-mininet-wifi/raw/master/mininet-wifi-draft-manual.pdf
 
 
 ## **Videos:**
