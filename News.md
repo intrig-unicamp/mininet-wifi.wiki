@@ -1,3 +1,8 @@
+**Version 2.2.1 available!**  
+* decoupled from mininet   
+* improvements on wmediumd 
+* errors fixed  
+
 **Version 1.8 available!**  
 * Initial implementation for VANETs
 * New Propagation Models implemented  
