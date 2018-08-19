@@ -30,6 +30,24 @@ Networks_ (IEEE Access 2017), DOI: 10.1109/access.2017.2671030. [ [[Paper | http
 tian Rothenberg. _How Far Can We Go? Towards Realistic Software-Defined Wireless Networking
 Experiments_, Oxford University Press (OUP), DOI: 10.1093/comjnl/bxx023. [ [[Paper | https://academic.oup.com/comjnl/article-abstract/doi/10.1093/comjnl/bxx023/3093135/How-Far-Can-We-Go-Towards-Realistic-Software?redirectedFrom=fulltext]] ]  
 
+**International Conference on Software Defined Systems 2017**  
+* Jafar Badarneh, Yaser Jararweh, Mahmoud Al-Ayyoub, Mohammad Al-Smadi and Ramon Fontes. _Software Defined Storage for Cooperative Mobile Edge Computing System_, International Conference on Software Defined Systems (SDS), Valencia, Spain. [ [[Paper | http://emergingtechnet.org/MCSMS2017/Detailed%20Programme%20FMEC-SDS.pdf]] ]  
+
+**IEEE Wireless Communications and Networking Conference 2018**  
+* Ramon dos Reis Fontes and Christian Esteve Rothenberg. _On the Krack
+Attack: Reproducing Vulnerability and a Software-Defined Mitigation Approach_, IEEE Wireless Communications and Networking Conference (WCNC). Barcelona,
+Spain, 2018. [ [[Paper | https://intrig.dca.fee.unicamp.br/wp-content/plugins/papercite/pdf/fontes2018krack.pdf]] ]  
+
+**IEEE Conference on Network Softwarization (NETSOFT) 2018**  
+* Claudia Campolo, Ramon R. Fontes, Antonio Iera, Christian E. Rothenberg
+and Antonella Molinaro. _Towards 5G Network Slicing for the V2X Ecosystem_, Workshop on Advances in Slicing for Softwarized Infrastructures (S4SI). IEEE Conference
+on Network Softwarization (NETSOFT). Montreal, Canada, 2018. [ [[Paper | https://intrig.dca.fee.unicamp.br/wp-content/plugins/papercite/pdf/campolo2018towards.pdf]] ]  
+
+**Elsevier Computers and Electrical Engineering 2018**  
+* Jafar Al-Badarneh, Yaser Jararweh, Mahmoud Al-Ayyoub, Ramon Fontes,
+Mohammad Al-Smadi and Christian Rothenberg. _Cooperative Mobile Edge Computing System for VANET-Based Software Defined Content Delivery_, Elsevier
+Computers and Electrical Engineering, 2018. [ [[Paper | https://www.sciencedirect.com/science/article/pii/S0045790617337187]] ]  
+
 ## Citations and Users
 
 * Please use this [ [[ .bib| http://www.bibsonomy.org/bib/bibtex/2b4f6ac6538a6228f2eb78e24db7cdc2c/chesteve ]] ]  when citing Mininet-WiFi: 
