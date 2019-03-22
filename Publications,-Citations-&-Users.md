@@ -66,3 +66,5 @@ Who uses our tool? Please, let us know:
 * Brian Linkletter: http://www.brianlinkletter.com/mininet-wifi-software-defined-network-emulator-supports-wifi-networks/
 * Code Project: http://www.codeproject.com/Tips/1064353/Using-Mininet-wifi-to-Simulate-Software-Defined-Wi
 
+### Mininet-WiFi Citations & Use Case Catalogue
+* http://goo.gl/cLUYmD pointing to https://docs.google.com/spreadsheets/d/1laEhejMg6th-Urgc-_RqBi2H6m308Rnh9uJpKZavEio/
