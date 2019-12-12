@@ -6,13 +6,15 @@
 ### About Mininet-WiFi
 Mininet-WiFi is a fork of Mininet (http://mininet.org/) which allows the using of both WiFi Stations and Access Points. Mininet-WiFi only add wifi features and you can work with it like you were working with Mininet.          
 
+### Mininet-WiFi Documentation and Web/Wiki
+[http://mininet-wifi.github.io/](http://mininet-wifi.github.io/)  
+
 ### The Mininet-WiFi Book
 [https://mininet-wifi.github.io/book/](https://mininet-wifi.github.io/book/) 
 In Portuguese and English, «Printed» and «E-book» versions.  
 «FREE» Get the first two chapters (100 out of 235 pages»).
 
-### Mininet-WiFi Documentation and Web/Wiki
-[http://mininet-wifi.github.io/](http://mininet-wifi.github.io/)  
+![The Mininet-WiFi Book](https://raw.githubusercontent.com/mininet-wifi/book/master/assets/images/book-en.png)
 
 ### Mailing List  
 [https://groups.google.com/forum/#!forum/mininet-wifi-discuss](https://groups.google.com/forum/#!forum/mininet-wifi-discuss)  
