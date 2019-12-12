@@ -1,5 +1,7 @@
 * [[Home | https://github.com/intrig-unicamp/mininet-wifi/wiki]]
 * [[Documentation | http://mininet-wifi.github.io/]]
+* [[Mininet-WiFi Book | ttps://mininet-wifi.github.io/book/ ]]
+
 
 ***
 * [[Demos: Tutorials & Videos | https://github.com/intrig-unicamp/mininet-wifi/wiki/Demos]]
